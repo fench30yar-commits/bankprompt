@@ -1,0 +1,1128 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>۱۳ پرامپت آمادهٔ ساخت وب‌سایت فارسی | گالری پرامپت‌ها</title>
+<meta name="description" content="گالری تعاملی ۱۳ پرامپت کامل و فارسی برای ساخت وب‌سایت کسب‌وکارها با هیرو اسکرول‌محور: معماری، هتل، خودرو، گردشگری، رستوران، زیبایی، باشگاه، مبلمان، ساختمان، کلینیک، گالری هنری، آموزشگاه و کارخانه.">
+<style>
+:root{
+  --bg:#f6f2ea; --surface:#ffffff; --surface-2:#f3eee3; --surface-3:#eae3d3;
+  --text:#1d1a15; --muted:#6c6558; --line:#e2dac9;
+  --accent:#a87a26; --accent-2:#7d5a16; --accent-soft:#f6ead0; --accent-text:#5c410c;
+  --ok:#1c7a4c; --ok-soft:#e1f3e9; --mark:#ffe27a; --shadow:0 8px 28px rgba(60,45,20,.08);
+  --radius:18px;
+}
+html[data-theme="dark"]{
+  --bg:#12110f; --surface:#1b1a17; --surface-2:#24221e; --surface-3:#2e2b26;
+  --text:#f1ecdf; --muted:#aca392; --line:#34302a;
+  --accent:#dcb569; --accent-2:#f0cf8d; --accent-soft:#2f2717; --accent-text:#f0cf8d;
+  --ok:#5cc795; --ok-soft:#1b3327; --mark:#6b581c; --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Vazirmatn","Vazir",Tahoma,"Segoe UI",sans-serif;
+  font-size:15px; line-height:1.9; -webkit-font-smoothing:antialiased;
+}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent-2)}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:fixed;top:-60px;right:16px;z-index:100;background:var(--accent);color:#fff;padding:8px 16px;border-radius:10px;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+/* ===== Header ===== */
+.topbar{
+  position:sticky; top:0; z-index:40;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{
+  max-width:1440px; margin:0 auto; padding:12px 24px;
+  display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+}
+.brand{display:flex; align-items:center; gap:12px; min-width:0}
+.logo{
+  width:44px; height:44px; border-radius:13px; flex-shrink:0;
+  display:grid; place-items:center; font-weight:800; font-size:21px;
+  background:linear-gradient(145deg,var(--accent),var(--accent-2)); color:#fff;
+  box-shadow:0 6px 16px rgba(168,122,38,.3);
+}
+html[data-theme="dark"] .logo{color:#1b1405}
+.brand h1{font-size:18px; margin:0; font-weight:800; letter-spacing:-.2px; line-height:1.5}
+.brand p{margin:0; font-size:12.5px; color:var(--muted); line-height:1.5}
+.top-actions{display:flex; align-items:center; gap:10px; margin-inline-start:auto; flex:1 1 320px; justify-content:flex-end}
+.search{position:relative; flex:1 1 280px; max-width:480px}
+.search input{
+  width:100%; padding:10px 40px 10px 14px; border-radius:12px;
+  border:1px solid var(--line); background:var(--surface); color:var(--text);
+  transition:border-color .15s, box-shadow .15s;
+}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); outline:none}
+.search .s-ico{position:absolute; top:50%; right:13px; transform:translateY(-50%); color:var(--muted); pointer-events:none; font-size:15px}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  padding:9px 15px; border-radius:11px; border:1px solid var(--line);
+  background:var(--surface); color:var(--text); font-weight:600; font-size:13.5px;
+  transition:background .15s, border-color .15s, transform .1s; white-space:nowrap;
+}
+.btn:hover{background:var(--surface-2); border-color:var(--accent)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:linear-gradient(145deg,var(--accent),var(--accent-2)); border-color:transparent; color:#fff; box-shadow:0 5px 14px rgba(168,122,38,.28)}
+html[data-theme="dark"] .btn.primary{color:#1b1405}
+.btn.primary:hover{filter:brightness(1.06); background:linear-gradient(145deg,var(--accent),var(--accent-2))}
+.btn.ghost{background:transparent}
+.btn.icon{padding:9px 11px; line-height:1}
+.btn[aria-pressed="true"]{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-text)}
+.btn:disabled{opacity:.45; cursor:not-allowed}
+
+/* ===== Layout ===== */
+.layout{
+  max-width:1440px; margin:0 auto; padding:24px;
+  display:grid; grid-template-columns:320px minmax(0,1fr); gap:24px; align-items:start;
+}
+.sidebar{
+  position:sticky; top:88px; align-self:start;
+  max-height:calc(100vh - 110px); overflow:auto;
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+  padding:14px; box-shadow:var(--shadow); scrollbar-width:thin;
+}
+.side-panel{display:flex; flex-direction:column; gap:10px}
+.filter-row{display:flex; gap:8px}
+.chip{
+  border:1px solid var(--line); background:var(--surface); color:var(--text);
+  padding:6px 12px; border-radius:999px; font-size:12.5px; font-weight:600;
+  transition:all .15s; line-height:1.7;
+}
+.chip:hover{border-color:var(--accent)}
+.chip.active{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-text)}
+.chip-more{border-style:dashed; color:var(--muted); font-weight:500}
+.tags{display:flex; flex-wrap:wrap; gap:6px}
+.tags .chip{font-size:11.5px; padding:4px 10px; font-weight:500}
+.side-label{font-size:11.5px; color:var(--muted); font-weight:700; margin:2px 0 0}
+.progress-box{background:var(--surface-2); border-radius:12px; padding:9px 12px; font-size:12px; color:var(--muted)}
+.progress-box b{color:var(--text)}
+.bar{height:6px; border-radius:99px; background:var(--surface-3); overflow:hidden; margin-top:6px}
+.bar i{display:block; height:100%; width:0; background:linear-gradient(90deg,var(--accent-2),var(--accent)); border-radius:99px; transition:width .35s}
+.count{font-size:12px; color:var(--muted); margin:10px 2px 6px}
+.card-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
+.card{
+  width:100%; display:flex; align-items:flex-start; gap:10px; text-align:right;
+  padding:10px 10px; border-radius:13px; border:1px solid transparent; background:transparent;
+  transition:background .15s, border-color .15s;
+}
+.card:hover{background:var(--surface-2)}
+.card.active{background:var(--accent-soft); border-color:var(--accent)}
+.card .num{
+  flex-shrink:0; width:30px; height:30px; border-radius:9px; display:grid; place-items:center;
+  background:var(--surface-2); color:var(--muted); font-weight:700; font-size:12.5px;
+}
+.card.active .num{background:var(--accent); color:#fff}
+html[data-theme="dark"] .card.active .num{color:#1b1405}
+.card .c-main{min-width:0; flex:1}
+.card .c-title{font-size:13.5px; font-weight:700; line-height:1.6; display:block}
+.card .c-meta{font-size:11px; color:var(--muted); display:flex; gap:5px; align-items:center; margin-top:2px; flex-wrap:wrap}
+.badge-ok{background:var(--ok-soft); color:var(--ok); border-radius:99px; padding:0 7px; font-size:10.5px; font-weight:700}
+.star{flex-shrink:0; background:none; border:none; padding:4px; font-size:16px; line-height:1; color:var(--muted); border-radius:8px}
+.star:hover{color:var(--accent)}
+.star[aria-pressed="true"]{color:var(--accent)}
+.mobile-only{display:none}
+
+/* ===== Main / welcome ===== */
+main{min-width:0}
+.welcome{
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+  padding:34px 34px 30px; box-shadow:var(--shadow);
+}
+.welcome .eyebrow{display:inline-block; font-size:12px; font-weight:700; color:var(--accent-text); background:var(--accent-soft); padding:3px 12px; border-radius:99px; margin-bottom:10px}
+.welcome h2{margin:0 0 8px; font-size:26px; line-height:1.5; letter-spacing:-.3px}
+.welcome p.lead{color:var(--muted); margin:0 0 22px; max-width:70ch}
+.steps{list-style:none; padding:0; margin:0 0 24px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.steps li{background:var(--surface-2); border-radius:14px; padding:14px 16px; display:flex; gap:12px; align-items:flex-start}
+.steps .step-n{flex-shrink:0; width:28px; height:28px; border-radius:9px; background:var(--accent); color:#fff; display:grid; place-items:center; font-weight:800; font-size:13px}
+html[data-theme="dark"] .steps .step-n{color:#1b1405}
+.steps b{display:block; font-size:13.5px}
+.steps span.d{font-size:12.5px; color:var(--muted); line-height:1.8; display:block}
+.quick-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:8px; margin-top:26px}
+.quick-grid button{
+  text-align:right; padding:10px 12px; border-radius:12px; border:1px solid var(--line);
+  background:var(--surface); font-size:13px; font-weight:600; transition:all .15s; display:flex; gap:8px; align-items:center;
+}
+.quick-grid button:hover{border-color:var(--accent); background:var(--accent-soft)}
+.quick-grid .qn{color:var(--muted); font-weight:700; font-size:11.5px}
+.welcome .welcome-actions{display:flex; gap:10px; flex-wrap:wrap}
+.welcome-actions .btn{white-space:normal; text-align:center; max-width:100%; line-height:1.7}
+
+/* ===== Viewer ===== */
+.viewer{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px 30px 30px; box-shadow:var(--shadow)}
+.viewer-head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap}
+.v-num{font-size:12px; font-weight:700; color:var(--accent-text); background:var(--accent-soft); padding:2px 11px; border-radius:99px}
+.viewer h2{margin:8px 0 0; font-size:24px; line-height:1.5; letter-spacing:-.3px}
+.summary{color:var(--muted); margin:12px 0 14px; font-size:14.5px; line-height:2}
+.v-tags{margin-bottom:18px}
+.actions{display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding-bottom:16px; border-bottom:1px solid var(--line)}
+.actions .spacer{flex:1 1 10px}
+.toc{display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 4px}
+.toc button{
+  font-size:11.5px; padding:4px 10px; border-radius:99px; border:1px dashed var(--line);
+  background:transparent; color:var(--muted); transition:all .15s;
+}
+.toc button:hover{color:var(--accent-text); border-color:var(--accent); background:var(--accent-soft)}
+.controls-row{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:10px 0 6px; font-size:12px; color:var(--muted)}
+.controls-row .btn{padding:5px 11px; font-size:12px; font-weight:500; border-radius:9px}
+.controls-row .file-hint{margin-inline-start:auto; font-size:11.5px}
+.controls-row .file-hint code{background:var(--surface-2); padding:1px 7px; border-radius:6px; direction:ltr; display:inline-block}
+
+.prompt-body{margin-top:8px}
+.sec{border:1px solid var(--line); border-radius:14px; margin:10px 0; overflow:hidden; background:var(--surface)}
+.sec.sec-info{border-color:var(--accent); background:linear-gradient(180deg,var(--accent-soft),transparent 120px)}
+.sec-head{
+  width:100%; display:flex; align-items:center; gap:10px; justify-content:space-between;
+  background:transparent; border:none; padding:11px 16px; text-align:right; font-weight:700; font-size:14.5px;
+}
+.sec-head:hover{background:var(--surface-2)}
+.sec-head .sec-left{display:flex; align-items:center; gap:8px; min-width:0}
+.sec-head .need{font-size:10.5px; font-weight:700; background:var(--accent); color:#fff; padding:1px 8px; border-radius:99px; white-space:nowrap}
+html[data-theme="dark"] .sec-head .need{color:#1b1405}
+.sec-head .chev{transition:transform .2s; color:var(--muted); font-size:12px; flex-shrink:0}
+.sec.collapsed .sec-head .chev{transform:rotate(-90deg)}
+.sec.collapsed .sec-body{display:none}
+.sec-head:focus-visible{outline-offset:-3px}
+.sec-body{padding:2px 18px 12px; border-top:1px solid var(--line)}
+.sec-body p{margin:10px 0}
+.sec-body h4{margin:16px 0 6px; font-size:14px; color:var(--accent-text)}
+.sec-body ul,.sec-body ol{margin:8px 0; padding-inline-start:22px}
+.sec-body li{margin:3px 0}
+.sec-body li::marker{color:var(--accent)}
+.sec-body code{background:var(--surface-2); padding:1px 6px; border-radius:6px; font-size:13px; font-family:ui-monospace,"Cascadia Code",Consolas,monospace}
+.sec-body strong{font-weight:800}
+mark.hit{background:var(--mark); color:inherit; padding:0 2px; border-radius:4px}
+
+.empty{background:var(--surface); border:1px dashed var(--line); border-radius:var(--radius); padding:44px 24px; text-align:center; color:var(--muted)}
+.empty b{display:block; color:var(--text); font-size:17px; margin-bottom:6px}
+
+/* ===== Footer ===== */
+.site-footer{max-width:1440px; margin:6px auto 0; padding:0 24px 40px}
+.footer-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px 30px; box-shadow:var(--shadow)}
+.footer-card h2{margin:0 0 14px; font-size:18px}
+.footer-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px}
+.footer-grid div{background:var(--surface-2); border-radius:14px; padding:14px 16px; font-size:13px; color:var(--muted); line-height:1.9}
+.footer-grid b{display:block; color:var(--text); font-size:13.5px; margin-bottom:4px}
+.footer-note{margin:16px 0 0; font-size:12px; color:var(--muted)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed; bottom:22px; right:50%; transform:translate(50%, 20px);
+  background:var(--text); color:var(--bg); padding:10px 20px; border-radius:12px;
+  font-size:13px; font-weight:600; opacity:0; pointer-events:none;
+  transition:opacity .2s, transform .2s; z-index:80; box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:calc(100vw - 32px); text-align:center;
+}
+.toast.show{opacity:1; transform:translate(50%, 0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1000px){
+  .layout{grid-template-columns:1fr; padding:16px; gap:16px}
+  .sidebar{position:static; max-height:none; overflow:visible}
+  .mobile-only{display:inline-flex; width:100%; justify-content:space-between}
+  .sidebar:not(.open) .side-panel{display:none}
+  .card-list{max-height:320px; overflow:auto}
+  .viewer{padding:20px 18px 24px}
+  .welcome{padding:24px 18px 22px}
+  .welcome h2{font-size:21px}
+  .steps{grid-template-columns:1fr}
+  .topbar-in{padding:10px 16px}
+  .brand h1{font-size:16px}
+  .brand p{display:none}
+  .actions .spacer{display:none}
+  .actions .btn{flex:1 1 auto}
+  .footer-card{padding:20px 18px}
+  .site-footer{padding:0 16px 28px}
+}
+@media (max-width:480px){
+  .search{flex:1 1 100%; max-width:none}
+  .top-actions{flex-wrap:wrap}
+  .viewer h2{font-size:19px}
+  .controls-row .file-hint{width:100%; margin:4px 0 0}
+  .sec-head{font-size:13.5px; padding:10px 12px}
+  .sec-body{padding:2px 13px 10px}
+}
+
+@media print{
+  .topbar,.sidebar,.toc,.controls-row,.actions,.toast,.site-footer,.welcome,.empty{display:none!important}
+  body{background:#fff; color:#000; font-size:12pt}
+  .layout{display:block; padding:0; max-width:none}
+  .viewer{border:none; box-shadow:none; padding:0}
+  .sec{border-color:#bbb; break-inside:avoid}
+  .sec.collapsed .sec-body{display:block!important}
+  .sec.collapsed .sec-head .chev{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important; transition:none!important; scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">پ</div>
+      <div>
+        <h1>گالری پرامپت‌های ساخت وب‌سایت</h1>
+        <p>۱۳ پرامپت کامل فارسی برای ۱۳ کسب‌وکار — هیرو اسکرول‌محور و راست‌به‌چپ</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <label class="search">
+        <span class="visually-hidden">جست‌وجو در پرامپت‌ها</span>
+        <span class="s-ico" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="جست‌وجو در عنوان‌ها، برچسب‌ها و متن پرامپت‌ها…" autocomplete="off">
+      </label>
+      <button id="themeBtn" class="btn icon" type="button" aria-label="تغییر تم روشن و تاریک" title="تغییر تم روشن و تاریک">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="فهرست پرامپت‌ها و فیلترها">
+    <button id="listToggle" class="btn ghost mobile-only" type="button" aria-expanded="false" aria-controls="sidePanel">
+      <span>فهرست ۱۳ پرامپت و فیلترها</span><span aria-hidden="true">▾</span>
+    </button>
+    <div class="side-panel" id="sidePanel">
+      <div class="filter-row" role="group" aria-label="فیلتر پرامپت‌ها">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">همه (۱۳)</button>
+        <button class="chip" type="button" data-filter="fav" aria-pressed="false">★ علاقه‌مندی‌ها (<span id="favCount">۰</span>)</button>
+      </div>
+      <p class="side-label" id="tagLabel">فیلتر بر اساس برچسب</p>
+      <div class="tags" id="tagChips" role="group" aria-labelledby="tagLabel"></div>
+      <div class="progress-box" aria-live="polite">
+        <span><b id="copiedCount">۰</b> از ۱۳ پرامپت را کپی کرده‌اید</span>
+        <div class="bar" aria-hidden="true"><i id="progressBar"></i></div>
+      </div>
+    </div>
+    <p class="count" id="resultCount" aria-live="polite"></p>
+    <ul class="card-list" id="cardList"></ul>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <section id="welcome" class="welcome" aria-labelledby="welcomeTitle">
+      <span class="eyebrow">آماده برای ایجنت Freebuff</span>
+      <h2 id="welcomeTitle">۱۳ پرامپت کامل برای ساخت سایت فارسی</h2>
+      <p class="lead">هر پرامپت یک راهنمای کامل و مستقل برای ساخت یک وب‌سایت حرفه‌ای فارسی و راست‌به‌چپ است: هیرو اسکرول‌محور با ویدیو، صفحات و بخش‌ها، داده‌های نمونه، فرم‌ها، طراحی، دسترس‌پذیری، سئو، تست و انتشار. یک کسب‌وکار را از فهرست انتخاب کنید و متن پرامپت را کپی کنید.</p>
+      <ol class="steps">
+        <li><span class="step-n">۱</span><div><b>ویدیو بدهید یا بسازید</b><span class="d">یک ویدیوی ۶ تا ۱۰ ثانیه‌ای، افقی، بدون صدا و با حرکت پیوستهٔ دوربین (از بیرون به داخل). اگر ویدیو ندهید، پرامپت از ایجنت می‌خواهد موقتاً از تصویر جایگزین اسکرول‌محور استفاده کند و کد ویدیو را آماده نگه دارد.</span></div></li>
+        <li><span class="step-n">۲</span><div><b>عکس‌ها را ضمیمه کنید</b><span class="d">چند عکس واقعی از فضا، محصول یا خدمات بدهید تا سایت با تصاویر خودتان ساخته شود. اگر عکس ندهید، ایجنت تصویر مناسب تولید می‌کند.</span></div></li>
+        <li><span class="step-n">۳</span><div><b>بخش «اطلاعات پروژه» را پر کنید</b><span class="d">نام برند، شعار، شهر و آدرس، تلفن، ایمیل، اینستاگرام، رنگ سازمانی و فرم‌ها. درون هر پرامپت این بخش با رنگ طلایی مشخص شده است.</span></div></li>
+        <li><span class="step-n">۴</span><div><b>پرامپت را کپی کنید و بفرستید</b><span class="d">کل متن را به ایجنت بدهید. ایجنت سایت را می‌سازد، تست می‌کند و روی لینک عمومی Freebuff منتشر می‌کند و اسکرول ویدیو را روی همان لینک می‌سنجد.</span></div></li>
+      </ol>
+      <div class="welcome-actions">
+        <button id="startBtn" class="btn primary" type="button">شروع با پرامپت ۱ — معماری و دکوراسیون داخلی</button>
+      </div>
+      <h3 style="margin:26px 0 0; font-size:14px; color:var(--muted); font-weight:700">همهٔ کسب‌وکارها</h3>
+      <div class="quick-grid" id="quickGrid"></div>
+    </section>
+
+    <article id="viewer" class="viewer" hidden aria-labelledby="vTitle">
+      <div class="viewer-head">
+        <div>
+          <span class="v-num" id="vNum"></span>
+          <h2 id="vTitle"></h2>
+        </div>
+        <button id="favBtn" class="btn" type="button" aria-pressed="false">☆ افزودن به علاقه‌مندی‌ها</button>
+      </div>
+      <p class="summary" id="vSummary"></p>
+      <div class="tags v-tags" id="vTags"></div>
+
+      <div class="actions" role="group" aria-label="عملیات پرامپت">
+        <button id="copyBtn" class="btn primary" type="button">کپی پرامپت</button>
+        <button id="copyInfoBtn" class="btn" type="button">کپی بخش «اطلاعات پروژه»</button>
+        <button id="downloadBtn" class="btn" type="button">دانلود فایل .md</button>
+        <button id="linkBtn" class="btn" type="button">کپی لینک این پرامپت</button>
+        <span class="spacer"></span>
+        <button id="prevBtn" class="btn" type="button" title="پرامپت قبلی (کلید →)">→ قبلی</button>
+        <button id="nextBtn" class="btn" type="button" title="پرامپت بعدی (کلید ←)">بعدی ←</button>
+      </div>
+
+      <nav class="toc" id="vToc" aria-label="فهرست بخش‌های پرامپت"></nav>
+      <div class="controls-row">
+        <button id="expandAll" class="btn" type="button">باز کردن همهٔ بخش‌ها</button>
+        <button id="collapseAll" class="btn" type="button">بستن همهٔ بخش‌ها</button>
+        <span class="file-hint" id="vFile"></span>
+      </div>
+
+      <div class="prompt-body" id="vBody"></div>
+    </article>
+
+    <section id="noResults" class="empty" hidden aria-live="polite">
+      <b>نتیجه‌ای پیدا نشد</b>
+      <span>برای عبارت یا فیلتر دیگری جست‌وجو کنید.</span>
+      <div style="margin-top:14px"><button id="clearFilters" class="btn" type="button">پاک کردن جست‌وجو و فیلترها</button></div>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-card">
+    <h2>راهنمای سریع استفاده</h2>
+    <div class="footer-grid">
+      <div><b>ویدیو</b>بهترین نتیجه با ویدیوی واقعی به دست می‌آید: ۶ تا ۱۰ ثانیه، افقی، بدون صدا، با حرکت پیوستهٔ دوربین از بیرون به داخل. اگر ویدیو ندهید، کد آماده می‌ماند و تصویر جایگزین با حرکت اسکرول‌محور استفاده می‌شود.</div>
+      <div><b>عکس‌ها</b>چند عکس واقعی از فضا، محصول یا خدمات ضمیمه کنید تا سایت با تصاویر خودتان ساخته شود.</div>
+      <div><b>متن‌ها</b>نام برند، خدمات، قیمت‌ها، آدرس و شماره تماس را در بخش «اطلاعات پروژه» بنویسید.</div>
+      <div><b>انتشار</b>در پایان هر پرامپت از ایجنت خواسته شده سایت را روی لینک عمومی Freebuff منتشر کند و اسکرول ویدیو را روی همان لینک تست کند.</div>
+    </div>
+    <p class="footer-note">هر پرامپت کامل و مستقل است. کافی است فایل کسب‌وکار خود را انتخاب کنید، بخش «اطلاعات پروژه» را پر کنید و کل متن را کپی و به ایجنت Freebuff بدهید. متن کامل همهٔ ۱۳ پرامپت عیناً از پوشهٔ <code>prompts/</code> گرفته شده است.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===== دادهٔ پرامپت‌ها ===== */
+const META = [
+  {
+    id: "01",
+    title: "معماری و دکوراسیون داخلی",
+    file: "01-architecture-interior.md",
+    summary: "مناسب استودیوهای معماری و دکوراسیون داخلی. هیرو از نمای بیرون ساختمان شروع می‌شود و پیوسته تا درب ورودی، راهرو، نشیمن، آشپزخانه و اتاق خواب اصلی یا تراس پیش می‌رود. بخش‌های شاخص: خدمات، پروژه‌ها با فیلتر نوع فضا و سبک، صفحهٔ جزئیات با لایت‌باکس، فرآیند همکاری، تیم، نظرات کارفرماها، سوالات متداول و فرم مشاوره.",
+    tags: ["پروژه‌ها و گالری", "فرم مشاوره", "لایت‌باکس"]
+  },
+  {
+    id: "02",
+    title: "هتل، ویلا و اقامتگاه بوم‌گردی",
+    file: "02-hotel-villa-eco.md",
+    summary: "مناسب هتل، ویلا، سوئیت، کلبه و اقامتگاه بوم‌گردی. هیرو از جاده و محوطهٔ سبز و ورودی اقامتگاه تا لابی یا ایوان چوبی، اتاق و پنجرهٔ رو به طبیعت می‌رود. بخش‌های شاخص: حداقل ۶ اقامتگاه با فیلتر نوع و ظرفیت، ماشین‌حساب تقریبی هزینه (تعداد شب × قیمت) در صفحهٔ جزئیات، جاذبه‌های نزدیک، نظرات مهمان با امتیاز و فرم رزرو.",
+    tags: ["رزرو اقامت", "ماشین‌حساب قیمت", "فیلتر اقامتگاه"]
+  },
+  {
+    id: "03",
+    title: "خودرو و نمایندگی فروش",
+    file: "03-car-dealership.md",
+    summary: "مناسب نمایندگی‌های فروش خودرو. هیرو از نمای سه‌رخ خودرو در نور استودیویی تا درب راننده، کابین، داشبورد، فرمان و نمایشگر مرکزی جلو می‌رود. بخش‌های شاخص: خودروها با فیلتر بدنه، سوخت و قیمت، صفحهٔ جزئیات با انتخاب رنگ و محاسبهٔ تقریبی اقساط، مقایسهٔ دو خودرو، خدمات پس از فروش و فرم رزرو تست رانندگی.",
+    tags: ["کاتالوگ خودرو", "مقایسه", "محاسبه اقساط", "تست رانندگی"]
+  },
+  {
+    id: "04",
+    title: "گردشگری و تور مسافرتی",
+    file: "04-tourism-travel.md",
+    summary: "مناسب آژانس‌های گردشگری و تور مسافرتی. هیرو از نمای شهر مقصد در نور غروب شروع می‌شود و به خیابان و بازار محلی، جاذبه‌ها و نماد شاخص مقصد می‌رسد. بخش‌های شاخص: جست‌وجوی سریع تور، تورهای فعال، صفحهٔ جزئیات تور، مقاصد محبوب، چرا ما، نظرات مسافران و فرم رزرو یا استعلام.",
+    tags: ["جست‌وجوی تور", "تور و سفر", "فرم رزرو"]
+  },
+  {
+    id: "05",
+    title: "رستوران و کافه لوکس",
+    file: "05-restaurant-cafe.md",
+    summary: "مناسب رستوران‌ها و کافه‌های لوکس. هیرو از نمای شب رستوران با چراغ‌های گرم تا سالن اصلی، میز سرآشپز، آشپزخانهٔ باز و بشقاب آماده در دست سرآشپز می‌رود. بخش‌های شاخص: داستان سرآشپز، منوی دیجیتال، پیشنهاد سرآشپز، گالری، رویدادها، نظرات مهمان‌ها، ساعات کاری و فرم رزرو میز.",
+    tags: ["منوی دیجیتال", "رزرو میز", "رویدادها"]
+  },
+  {
+    id: "06",
+    title: "سالن زیبایی و اسپا",
+    file: "06-beauty-spa.md",
+    summary: "مناسب سالن‌های زیبایی و اسپا. هیرو از نمای ورودی سالن تا میز پذیرش، سالن خدمات و آینه‌ها و اتاق ماساژ با شمع و حوله‌های سفید می‌رود. بخش‌های شاخص: خدمات و قیمت، پکیج‌ها و پیشنهادهای ویژه، قبل و بعد، معرفی تیم متخصصان، نظرات مشتریان و فرم نوبت‌دهی.",
+    tags: ["لیست خدمات و قیمت", "قبل و بعد", "نوبت‌دهی"]
+  },
+  {
+    id: "07",
+    title: "باشگاه ورزشی و استخر",
+    file: "07-gym-pool.md",
+    summary: "مناسب باشگاه‌های ورزشی و استخر. هیرو از نمای ورودی باشگاه تا سالن بدنسازی و دستگاه‌ها، ردیف وزنه‌ها، استخر با نور آبی و سونا و جکوزی می‌رود. بخش‌های شاخص: امکانات، کلاس‌ها، مربیان، پلن‌های عضویت، گالری، نظرات اعضا و فرم ثبت‌نام یا مشاوره.",
+    tags: ["پلن عضویت", "کلاس‌ها", "فرم ثبت‌نام"]
+  },
+  {
+    id: "08",
+    title: "مبلمان و آشپزخانه",
+    file: "08-furniture-kitchen.md",
+    summary: "مناسب برندهای مبلمان و آشپزخانه. هیرو به آشپزخانهٔ مدرن نزدیک می‌شود: نمای کامل، کابینت‌ها، دستگیره‌ها، سطح سنگ کوارتز و جزئیات یراق‌آلات. بخش‌های شاخص: دسته‌بندی و کاتالوگ محصولات، صفحهٔ جزئیات محصول، لیست استعلام، فرآیند ساخت و نصب، گارانتی و خدمات و فرم استعلام قیمت.",
+    tags: ["کاتالوگ محصول", "لیست استعلام", "گارانتی"]
+  },
+  {
+    id: "09",
+    title: "سازنده و پیمانکار ساختمان",
+    file: "09-construction-contractor.md",
+    summary: "مناسب شرکت‌های ساختمانی و پیمانکاری. هیرو روند ساخت را نشان می‌دهد: زمین خالی، فونداسیون، اسکلت، دیوارچینی و سقف، نمای ساختمان و ساختمان کامل با چراغ‌های روشن در غروب. بخش‌های شاخص: خدمات، نمونه پروژه‌ها با صفحهٔ جزئیات، مراحل کار، تضمین‌ها و مجوزها و فرم درخواست مشاوره یا برآورد.",
+    tags: ["نمونه پروژه‌ها", "مراحل ساخت", "فرم برآورد"]
+  },
+  {
+    id: "10",
+    title: "کلینیک زیبایی و دندان‌پزشکی",
+    file: "10-clinic-dental.md",
+    summary: "مناسب کلینیک‌های زیبایی و دندان‌پزشکی. هیرو از نمای ورودی کلینیک تا پذیرش، راهرو، اتاق درمان با تجهیزات مدرن و لبخند بیمار می‌رود. بخش‌های شاخص: خدمات با فیلتر، معرفی پزشکان، چرا ما، قبل و بعد، نظرات بیماران، سوالات متداول و فرم نوبت‌دهی.",
+    tags: ["فیلتر خدمات", "قبل و بعد", "نوبت‌دهی"]
+  },
+  {
+    id: "11",
+    title: "گالری هنری و نمایشگاه",
+    file: "11-art-gallery.md",
+    summary: "مناسب گالری‌های هنری و نمایشگاه‌ها. هیرو از ورودی گالری تا سالن اصلی با دیوارهای سفید و حرکت آرام از کنار تابلوها و توقف روی اثر شاخص می‌رود. بخش‌های شاخص: آثار با صفحهٔ جزئیات، هنرمندان، نمایشگاه‌ها، رویدادها، فرم استعلام خرید و خبرنامه.",
+    tags: ["آثار و هنرمندان", "نمایشگاه‌ها", "خبرنامه"]
+  },
+  {
+    id: "12",
+    title: "مدرسه و آموزشگاه",
+    file: "12-school-academy.md",
+    summary: "مناسب مدرسه‌ها و آموزشگاه‌ها. هیرو از نمای ساختمان تا راهرو با تخته‌اعلان‌ها، کلاس پرنور، کارگاه یا آزمایشگاه و کتابخانه یا حیاط می‌رود. بخش‌های شاخص: مقاطع یا دوره‌ها با صفحهٔ جزئیات، اساتید و مربیان، امکانات، تقویم آموزشی و اخبار، نظرات دانش‌آموزان یا والدین و فرم پیش‌ثبت‌نام.",
+    tags: ["دوره‌ها و مقاطع", "تقویم آموزشی", "پیش‌ثبت‌نام"]
+  },
+  {
+    id: "13",
+    title: "شرکت صنعتی و کارخانه",
+    file: "13-factory-industry.md",
+    summary: "مناسب شرکت‌های صنعتی و کارخانه‌ها. هیرو خط تولید را نشان می‌دهد: سالن کارخانه و مواد اولیه، دستگاه‌ها و نوار تولید، مراحل ساخت و پردازش، بسته‌بندی و محصول نهایی آمادهٔ ارسال. بخش‌های شاخص: محصولات با صفحهٔ جزئیات و مقایسه، خطوط و توان تولید، کیفیت و آزمایشگاه، پروژه‌ها و مشتریان، اخبار و فرم درخواست همکاری یا استعلام.",
+    tags: ["کاتالوگ محصول", "مقایسه", "توان تولید", "فرم استعلام"]
+  }
+];
+
+/* متن خام هر پرامپت؛ هنگام ساخت فایل از prompts/*.md تزریق شده است */
+const CONTENT = {"01": "# پرامپت ساخت وب‌سایت معماری و دکوراسیون داخلی\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک استودیوی معماری و دکوراسیون داخلی بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام برند: [مثلاً «استودیو معماری آریا»]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- حوزهٔ تمرکز: [مسکونی / تجاری / اداری / بازسازی / همه]\n- رنگ سازمانی: [مثلاً برنزی گرم]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم مشاوره: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای بیرونی ساختمان در نور گرگ‌ومیش یا طلایی → عبور از درب ورودی → راهرو → نشیمن → آشپزخانه → اتاق خواب اصلی یا تراس با منظره.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، پروژه‌ها، خدمات، درباره ما، تماس» و دکمهٔ «درخواست مشاوره». منوی موبایل هم داشته باشد.\n2. **هیرو اسکرول‌محور** با عنوان «فضاهایی که زندگی را می‌سازند» و زیرعنوان کوتاه.\n3. **دربارهٔ استودیو:** داستان، رویکرد و آمار (تعداد پروژه، سال تجربه، متر مربع طراحی‌شده).\n4. **خدمات:** طراحی معماری، طراحی داخلی، بازسازی، نظارت بر اجرا، طراحی نما، طراحی محوطه. هر کدام با توضیح کوتاه و آیکون.\n5. **پروژه‌ها:** حداقل ۸ پروژه با فیلتر بر اساس نوع فضا (مسکونی، تجاری، اداری، بازسازی)، سبک (مدرن، مینیمال، کلاسیک، نئوکلاسیک) و مرتب‌سازی. هر کارت: تصویر، نام، سبک، متراژ، مکان، سال.\n6. **صفحهٔ جزئیات پروژه:** گالری با لایت‌باکس و پیمایش کیبورد، مشخصات (متراژ، سال، مکان، سبک، متریال‌های اصلی)، توضیح، پروژه‌های مشابه و فرم مشاوره.\n7. **گالری تصاویر:** شبکهٔ تصاویر با فیلتر و لایت‌باکس.\n8. **فرآیند همکاری:** ۵ مرحله (گفت‌وگو، طراحی مفهومی، طراحی اجرایی، اجرا، تحویل).\n9. **تیم:** ۴ نفر با نقش و بیوگرافی کوتاه.\n10. **نظرات کارفرماها:** حداقل ۳ نظر با نام و نوع پروژه.\n11. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ هزینه، زمان و مراحل.\n12. **فرم مشاوره:** نام، تلفن، ایمیل، نوع پروژه، متراژ تقریبی، بودجهٔ تقریبی، زمان مناسب تماس، توضیح.\n13. **فوتر:** اطلاعات تماس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/projects.js`) نگه دار. پروژه‌های نمونه با نام‌های فارسی و مکان‌های ایرانی (تهران، کیش، اصفهان، شیراز، مشهد، نوشهر). قیمت‌ها در صورت لزوم به تومان. داده‌ها واقع‌گرایانه باشند، نه خالی یا تکراری.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). ایمیل اعتبارسنجی ساده داشته باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: کرم و خاکی گرم، مشکی ذغالی، لهجهٔ برنزی یا چوب گردو.\n- تایپوگرافی ظریف و لوکس، فضای سفید کافی، خط‌های نازک.\n- انیمیشن ورود ملایم بخش‌ها با IntersectionObserver. بدون انیمیشن سنگین.\n- تصاویر با کیفیت از فضای داخلی مدرن. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلترها، صفحهٔ جزئیات، لایت‌باکس، فرم‌ها، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "02": "# پرامپت ساخت وب‌سایت هتل، ویلا و اقامتگاه بوم‌گردی\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک هتل، ویلا یا اقامتگاه بوم‌گردی بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام اقامتگاه: [مثلاً «اقامتگاه بوم‌گردی ارغوان»]\n- شعار: [یک جمله کوتاه]\n- شهر/منطقه: [مثلاً ماسال، گیلان]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- نوع اقامت: [ویلا / اتاق / سوئیت / کلبه / ترکیبی]\n- رنگ سازمانی: [مثلاً سبز طبیعی و چوب]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم رزرو: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: جاده و محوطهٔ سبز و ورودی اقامتگاه → عبور از درب → لابی یا ایوان چوبی → اتاق با تخت و پنجرهٔ رو به منظره → باز شدن پنجره به طبیعت.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، اقامت‌گاه‌ها، امکانات، گالری، نظرات مهمان، تماس» و دکمهٔ «رزرو اقامت».\n2. **هیرو اسکرول‌محور** با عنوان «آرامش را در دل طبیعت تجربه کنید» و زیرعنوان کوتاه.\n3. **دربارهٔ اقامتگاه:** داستان، موقعیت، فاصله تا جاذبه‌های مهم.\n4. **اقامت‌گاه‌ها / اتاق‌ها:** حداقل ۶ مورد با فیلتر بر اساس نوع (ویلا، اتاق، سوئیت، کلبه)، ظرفیت و امکانات. هر کارت: تصویر، نام، ظرفیت، متراژ، امکانات کلیدی، قیمت هر شب به تومان.\n5. **صفحهٔ جزئیات اقامتگاه:** گالری با لایت‌باکس، امکانات کامل، قوانین، قیمت شبانه، ماشین‌حساب تقریبی هزینه (تعداد شب × قیمت)، اقامت‌گاه‌های مشابه و فرم رزرو.\n6. **امکانات اقامتگاه:** صبحانه، اینترنت، پارکینگ، استخر یا آلاچیق، امکان همراه داشتن حیوان خانگی، آتشدان و مانند آن.\n7. **گالری تصاویر:** شبکهٔ تصاویر با لایت‌باکس.\n8. **تجربه‌ها و جاذبه‌های نزدیک:** ۴ تا ۶ مورد با فاصله و توضیح کوتاه.\n9. **نظرات مهمان‌ها:** حداقل ۴ نظر با نام، تاریخ شمسی و امتیاز از ۵.\n10. **قوانین اقامت و سوالات متداول:** آکاردئونی، شامل ساعت ورود و خروج، لغو رزرو، کودک، حیوان خانگی.\n11. **فرم رزرو:** نام، تلفن، تاریخ ورود، تاریخ خروج، تعداد مهمان بزرگسال و کودک، نوع اقامتگاه، توضیح.\n12. **فوتر:** اطلاعات تماس، آدرس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/stays.js`) نگه دار. اقامت‌گاه‌های نمونه با نام‌های فارسی و منطقه‌های ایرانی (ماسال، کلاردشت، رامسر، کویر مصر، یاسوج). قیمت‌ها واقع‌گرایانه به تومان. داده‌ها خالی یا تکراری نباشند.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). تاریخ خروج باید بعد از تاریخ ورود باشد. تعداد مهمان حداقل ۱ باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: سبز طبیعی، چوب گرم، کرم و آبی آسمان. حس آرامش و طبیعت.\n- تصاویر با کیفیت از اقامتگاه، اتاق‌ها و منظره. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلترها، صفحهٔ جزئیات، ماشین‌حساب قیمت، لایت‌باکس، فرم رزرو، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "03": "# پرامپت ساخت وب‌سایت خودرو و نمایندگی فروش\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک نمایندگی فروش خودرو بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام نمایندگی: [مثلاً «نمایندگی خودرو آریا»]\n- برند یا مدل‌های عرضه‌شده: [مثلاً چند مدل سدان و شاسی‌بلند]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- رنگ سازمانی: [مثلاً مشکی و نقره‌ای]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم تست رانندگی: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته دور خودرو از بیرون به داخل کابین حرکت می‌کند: نمای سه‌رخ خودرو در نور استودیویی → چرخش به سمت درب راننده → باز شدن درب → نشستن روی صندلی راننده → داشبورد و فرمان → نمایشگر مرکزی.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، خودروها، تست رانندگی، خدمات پس از فروش، درباره ما، تماس» و دکمهٔ «رزرو تست رانندگی».\n2. **هیرو اسکرول‌محور** با عنوان «رانندگی را از نزدیک تجربه کنید» و زیرعنوان کوتاه.\n3. **دربارهٔ نمایندگی:** سابقه، خدمات، تعهدها و آمار (سال سابقه، مشتری راضی، خودرو تحویلی).\n4. **خودروها:** حداقل ۶ خودرو با فیلتر بر اساس نوع بدنه (سدان، شاسی‌بلند، هاچبک)، نوع سوخت (بنزینی، هیبریدی، برقی) و محدودهٔ قیمت. مرتب‌سازی بر اساس قیمت و سال. هر کارت: تصویر، نام، سال، نوع، قیمت به تومان.\n5. **صفحهٔ جزئیات خودرو:** گالری تصاویر با لایت‌باکس، انتخاب رنگ (با تغییر نمایش رنگ خودرو)، مشخصات فنی کامل (موتور، گیربکس، سوخت، توان، شتاب صفر تا صد، مصرف، ظرفیت سرنشین، اندازه)، آپشن‌ها، قیمت، محاسبهٔ تقریبی اقساط و دکمهٔ «رزرو تست رانندگی» که به فرم با مدل انتخاب‌شده می‌رود.\n6. **مقایسهٔ خودروها:** امکان انتخاب دو خودرو و نمایش کنار هم مشخصات.\n7. **تست رانندگی:** توضیح مراحل و فرم رزرو.\n8. **خدمات پس از فروش:** سرویس دوره‌ای، گارانتی، قطعات، بیمه و امداد.\n9. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ گارانتی، اقساط، تحویل و تست رانندگی.\n10. **فرم تست رانندگی:** نام، تلفن، مدل خودرو، تاریخ پیشنهادی، ساعت، گواهینامه دارد؟، توضیح.\n11. **فوتر:** اطلاعات تماس، آدرس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/cars.js`) نگه دار. مدل‌ها را نمونه و واقع‌گرایانه بنویس. اگر نام برند واقعی نمی‌خواهم، از نام‌های فرضی استفاده کن. قیمت‌ها به تومان باشند.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). ایمیل اعتبارسنجی ساده داشته باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: مشکی، نقره‌ای، سفید با لهجهٔ رنگ یکی از خودروها. حس مدرن و تکنیکال.\n- تصاویر با کیفیت از خودرو در نور استودیویی یا فضای باز. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلترها، صفحهٔ جزئیات، انتخاب رنگ، مقایسه، لایت‌باکس، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "04": "# پرامپت ساخت وب‌سایت گردشگری و تور مسافرتی\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک آژانس گردشگری بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام آژانس: [مثلاً «سفرهای آریا»]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- مقصدهای اصلی: [مثلاً کیش، استانبول، گرجستان، شمال]\n- رنگ سازمانی: [مثلاً فیروزه‌ای و شنی]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم رزرو: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از منظرهٔ شهر مقصد در نور غروب شروع می‌کند: نمای هوایی یا بلند از شهر و نماد اصلی → حرکت به سمت خیابان و بازار محلی → عبور از میان جاذبه‌ها → رسیدن به نماد یا منظرهٔ شاخص مقصد.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، تورها، مقاصد، درباره ما، تماس» و دکمهٔ «رزرو تور».\n2. **هیرو اسکرول‌محور** با عنوان «مقصد بعدی‌ات را انتخاب کن» و زیرعنوان کوتاه.\n3. **جست‌وجوی سریع تور:** مقصد، تاریخ حرکت، تعداد مسافر و دکمهٔ جست‌وجو که به فهرست تورها با فیلتر اعمال‌شده می‌رود.\n4. **تورهای فعال:** حداقل ۸ تور با فیلتر بر اساس مقصد، نوع تور (تفریحی، زیارتی، طبیعت‌گردی، فرهنگی)، مدت (روز) و محدودهٔ بودجه. مرتب‌سازی بر اساس قیمت و محبوبیت. هر کارت: تصویر، نام، مقصد، مدت، تاریخ حرکت، قیمت از به تومان.\n5. **صفحهٔ جزئیات تور:** گالری با لایت‌باکس، برنامهٔ روزانه به صورت آکاردئونی (روز اول، روز دوم و ...)، خدمات شامل و خدمات غیرشامل، نوع اقامت و هتل، وضعیت ویزا، ظرفیت باقی‌مانده، شرایط لغو، تورهای مشابه و فرم رزرو با نام تور انتخاب‌شده.\n6. **مقاصد محبوب:** کارت مقصدها با تعداد تور و تصویر.\n7. **چرا ما:** بیمهٔ مسافرتی، راهنمای محلی، پشتیبانی ۲۴ ساعته، قیمت شفاف.\n8. **نظرات مسافران:** حداقل ۴ نظر با نام، مقصد و تاریخ شمسی.\n9. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ ویزا، پرداخت، لغو و مدارک.\n10. **فرم رزرو / استعلام:** نام، تلفن، نام تور یا مقصد، تاریخ حرکت، تعداد بزرگسال، تعداد کودک، توضیح.\n11. **فوتر:** اطلاعات تماس، آدرس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/tours.js`) نگه دار. تورها با مقصدهای واقعی و پرطرفدار ایرانی و خارجی، مدت، قیمت از (تومان)، تاریخ‌های حرکت شمسی و برنامهٔ روزانهٔ واقع‌گرایانه. داده‌ها خالی یا تکراری نباشند.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). تعداد مسافر حداقل ۱ باشد.\n- محاسبهٔ تقریبی قیمت بر اساس تعداد مسافر در فرم نمایش داده شود.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: آبی اقیانوس، فیروزه‌ای، شنی و نارنجی غروب. حس سفر و انرژی.\n- تصاویر با کیفیت از مقصدها. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، جست‌وجوی تور، فیلترها، صفحهٔ جزئیات، آکاردئون برنامهٔ روزانه، لایت‌باکس، فرم رزرو، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "05": "# پرامپت ساخت وب‌سایت رستوران و کافه لوکس\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک رستوران یا کافهٔ لوکس بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام رستوران: [مثلاً «رستوران باغ آریا»]\n- نوع غذا: [ایرانی / مدیترانه‌ای / فرنگی / کافه]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- ساعات کاری: [مثلاً ۱۲ تا ۲۴]\n- رنگ سازمانی: [مثلاً مشکی و طلایی]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم رزرو میز: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای رستوران در شب با چراغ‌های گرم → ورود از درب → سالن اصلی و میزهای چیده‌شده → عبور از کنار مهمان‌ها و میز سرآشپز → آشپزخانهٔ باز و شعلهٔ آتش → بشقاب آماده در دست سرآشپز.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، منو، گالری، داستان ما، تماس» و دکمهٔ «رزرو میز».\n2. **هیرو اسکرول‌محور** با عنوان «طعمی که به یاد می‌ماند» و زیرعنوان کوتاه.\n3. **داستان سرآشپز:** معرفی کوتاه، عکس، فلسفهٔ آشپزی.\n4. **منوی دیجیتال:** حداقل ۱۶ آیتم با دسته‌بندی (پیش‌غذا، غذای اصلی، دسر، نوشیدنی). فیلتر بر اساس دسته و برچسب (گیاهی، تند، بدون گلوتن، پیشنهاد سرآشپز). هر آیتم: تصویر، نام، توضیح کوتاه، قیمت به تومان، برچسب‌ها. جست‌وجو در منو هم داشته باشد.\n5. **پیشنهاد سرآشپز:** بخش ویژه با ۳ آیتم شاخص.\n6. **گالری:** تصاویر فضا و غذا با لایت‌باکس.\n7. **رزرو میز:** فرم رزرو و اطلاعات تماس.\n8. **رویدادها:** شب‌های موسیقی زنده، منوی ویژهٔ مناسبت‌ها و تقویم رویدادها (شمسی).\n9. **نظرات مهمان‌ها:** حداقل ۴ نظر با نام، تاریخ شمسی و امتیاز.\n10. **ساعات کاری و آدرس:** جدول ساعات کاری هفته، آدرس، شماره تماس و نقشهٔ ساده یا لینک نقشه.\n11. **فرم رزرو میز:** نام، تلفن، تاریخ، ساعت، تعداد نفرات، مناسبت (معمولی، تولد، سالگرد، جلسهٔ کاری)، درخواست خاص.\n12. **فوتر:** اطلاعات تماس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/menu.js`) نگه دار. نام غذاها فارسی و واقعی (قورمه‌سبزی، کباب بختیاری، فیش اند چیپس، بروسکتا، تیرامیسو، لاته و ...). قیمت‌ها به تومان و واقع‌گرایانه. داده‌ها خالی یا تکراری نباشند.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). تعداد نفرات بین ۱ و ۲۰ باشد. ساعت رزرو داخل ساعات کاری باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: مشکی، طلایی، زغالی و سبز تیره. حس لاکچری و گرم.\n- تصاویر با کیفیت از غذا و فضای رستوران. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- دادهٔ ساختاریافتهٔ منو (Menu Schema) در صفحهٔ اصلی.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر و جست‌وجوی منو، لایت‌باکس، فرم رزرو، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "06": "# پرامپت ساخت وب‌سایت سالن زیبایی و اسپا\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک سالن زیبایی و اسپا بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام سالن: [مثلاً «سالن زیبایی و اسپای آریا»]\n- خدمات اصلی: [مو / پوست / ناخن / ماساژ / اسپا / لیزر]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- ساعات کاری: [مثلاً ۱۰ تا ۲۱]\n- رنگ سازمانی: [مثلاً طلایی و کرم]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم نوبت‌دهی: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای ورودی سالن با نور گرم → عبور از درب → میز پذیرش → سالن خدمات و آینه‌ها → اتاق ماساژ و اسپا با شمع و حوله‌های سفید.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، خدمات، پکیج‌ها، تیم، نظرات، تماس» و دکمهٔ «رزرو نوبت».\n2. **هیرو اسکرول‌محور** با عنوان «زیبایی و آرامش، در یک تجربه» و زیرعنوان کوتاه.\n3. **دربارهٔ سالن:** فضا، استاندارد بهداشت، تجهیزات و آمار (سال سابقه، مشتری، متخصص).\n4. **خدمات و قیمت:** حداقل ۱۲ خدمت با دسته‌بندی (مو، پوست، ناخن، ماساژ، اسپا، لیزر). فیلتر بر اساس دسته. هر خدمت: نام، توضیح کوتاه، مدت (دقیقه)، قیمت به تومان.\n5. **پکیج‌ها و پیشنهادهای ویژه:** حداقل ۳ پکیج با قیمت و درصد تخفیف.\n6. **قبل و بعد:** اسلایدر تعاملی برای حداکثر ۳ نمونه (با ذکر اینکه تصاویر نمونه‌اند).\n7. **تیم متخصصان:** ۴ نفر با تخصص، سابقه و بیوگرافی کوتاه.\n8. **نظرات مشتریان:** حداقل ۴ نظر با امتیاز و تاریخ شمسی.\n9. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ نوبت، لغو، بی‌خطر بودن و آماده‌سازی.\n10. **فرم نوبت‌دهی:** نام، تلفن، خدمت، متخصص (اختیاری)، تاریخ، ساعت، توضیح.\n11. **فوتر:** اطلاعات تماس، آدرس، ساعات کاری، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/services.js`) نگه دار. خدمات نمونه با نام‌های فارسی (کراتین و احیا، رنگ و مش، میکاپ، پاکسازی پوست، ماساژ سوئدی، ماساژ سنگ داغ، لیزر، کاشت ناخن). قیمت‌ها به تومان و واقع‌گرایانه.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). تاریخ نباید در گذشته باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: صورتی پوستی، طلایی، کرم و زغالی. حس آرام، تمیز و لوکس.\n- تصاویر با کیفیت از فضای سالن و خدمات. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر خدمات، اسلایدر قبل و بعد، لایت‌باکس، فرم نوبت‌دهی، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "07": "# پرامپت ساخت وب‌سایت باشگاه ورزشی و استخر\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک باشگاه ورزشی و استخر بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام باشگاه: [مثلاً «مجموعهٔ ورزشی آریا»]\n- امکانات: [بدنسازی / استخر / سونا / جکوزی / کلاس‌های گروهی]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- ساعات کاری: [مثلاً ۶ تا ۲۳]\n- رنگ سازمانی: [مثلاً مشکی و سبز نئون]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم ثبت‌نام: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای ورودی باشگاه → سالن اصلی بدنسازی و دستگاه‌ها → عبور از کنار ردیف وزنه‌ها → استخر با نور آبی → سونا و جکوزی.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، امکانات، کلاس‌ها، مربیان، عضویت، تماس» و دکمهٔ «ثبت‌نام».\n2. **هیرو اسکرول‌محور** با عنوان «قوی‌تر از دیروز» و زیرعنوان کوتاه.\n3. **دربارهٔ باشگاه:** فضا، تجهیزات، آمار (متر مربع، تعداد دستگاه، عضو فعال، مربی).\n4. **امکانات:** سالن بدنسازی، استخر، سونا، جکوزی، سالن کلاس گروهی، رختکن. هر کدام با توضیح کوتاه.\n5. **کلاس‌ها:** حداقل ۸ کلاس (یوگا، پیلاتس، کراس‌فیت، شنا، ایروبیک، TRX، زومبا، بدنسازی بانوان). جدول هفتگی ریسپانسیو با فیلتر روز هفته. هر کلاس: نام، مربی، روز، ساعت، مدت، ظرفیت.\n6. **مربیان:** ۴ مربی با تخصص، مدرک و سابقه.\n7. **پلن‌های عضویت:** ماهانه، سه‌ماهه، شش‌ماهه، سالانه + خدمات هر پلن و قیمت به تومان. مقایسهٔ پلن‌ها کنار هم.\n8. **گالری:** تصاویر فضا با لایت‌باکس.\n9. **نظرات اعضا:** حداقل ۴ نظر با نام و امتیاز.\n10. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ ثبت‌نام، پزشک، لباس، استخر.\n11. **فرم ثبت‌نام / مشاوره:** نام، تلفن، پلن انتخابی، کلاس مورد علاقه، توضیح.\n12. **فوتر:** اطلاعات تماس، آدرس، ساعات کاری، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/gym.js`) نگه دار. کلاس‌ها، مربیان و پلن‌ها را واقع‌گرایانه بنویس. قیمت‌ها به تومان باشند.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو).\n- پلن و کلاس از لیست موجود انتخاب شوند.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: مشکی، سفید و یک رنگ نئون (سبز یا آبی). حس پرانرژی و حرفه‌ای.\n- تصاویر با کیفیت از باشگاه، تجهیزات و استخر. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر جدول کلاس‌ها، مقایسهٔ پلن‌ها، لایت‌باکس، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "08": "# پرامپت ساخت وب‌سایت مبلمان و آشپزخانه\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک برند مبلمان و آشپزخانه بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام برند: [مثلاً «خانه‌سازی آریا»]\n- محصولات: [آشپزخانه / کابینت / کمد دیواری / میز و صندلی / مبلمان]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- رنگ سازمانی: [مثلاً چوب گردو و کرم]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم استعلام قیمت: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته به آشپزخانه نزدیک می‌شود: نمای کامل آشپزخانهٔ مدرن → حرکت به سمت کابینت‌ها → نمای نزدیک درب‌ها و دستگیره‌ها → سطح سنگ کوارتز و رگه‌های آن → جزئیات یراق‌آلات و اتصال‌ها.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، محصولات، متریال‌ها، درباره ما، تماس» و دکمهٔ «استعلام قیمت».\n2. **هیرو اسکرول‌محور** با عنوان «جزئیات، جایی است که کیفیت پیدا می‌شود» و زیرعنوان کوتاه.\n3. **دربارهٔ کارگاه:** سابقه، مواد اولیه، دقت ساخت و آمار (پروژه، سال تجربه، رنگ و متریال).\n4. **دسته‌بندی محصولات:** کابینت، کمد دیواری، میز و صندلی، مبلمان، آشپزخانهٔ کامل.\n5. **کاتالوگ محصولات:** حداقل ۱۰ محصول با فیلتر بر اساس نوع، متریال (ام‌دی‌اف، روکش چوب، سنگ کوارتز، هایگلاس، روکش ممبران) و سبک (مدرن، مینیمال، کلاسیک). مرتب‌سازی بر اساس قیمت. هر کارت: تصویر، نام، نوع، متریال، قیمت از به تومان.\n6. **صفحهٔ جزئیات محصول:** گالری با لایت‌باکس، انتخاب متریال یا رنگ (تغییر تصویر یا نمایش رنگ انتخابی)، ابعاد، توضیحات، قیمت یا «استعلام قیمت»، محصولات مشابه، دکمهٔ افزودن به لیست استعلام.\n7. **لیست استعلام:** کاربر می‌تواند چند محصول را انتخاب کند و فرم استعلام را با همان محصولات بفرستد.\n8. **فرآیند ساخت و نصب:** ۵ مرحله (اندازه‌گیری، طراحی، ساخت، نصب، گارانتی).\n9. **گارانتی و خدمات:** توضیح ضمانت، پشتیبانی و تعمیر.\n10. **نظرات مشتریان:** حداقل ۴ نظر با نام و تاریخ شمسی.\n11. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ قیمت، زمان ساخت، نصب و گارانتی.\n12. **فرم استعلام قیمت:** نام، تلفن، نوع محصول، ابعاد تقریبی، شهر، توضیح. محصولات انتخاب‌شده به‌صورت خودکار در پیام فرم نمایش داده شوند.\n13. **فوتر:** اطلاعات تماس، آدرس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/products.js`) نگه دار. محصولات نمونه با نام فارسی (کابینت‌های کلاسیک گردو، کمد دیواری هایگلاس، میز ناهارخوری چوب بلوط). قیمت‌ها به تومان و واقع‌گرایانه.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو).\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود و لیست استعلام خالی شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: چوب گرم، کرم، طوسی و مشکی مات. حس کارگاه‌محور و باکیفیت.\n- تصاویر با کیفیت از آشپزخانه و مبلمان. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلترها، صفحهٔ محصول، انتخاب متریال، لیست استعلام، لایت‌باکس، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "09": "# پرامپت ساخت وب‌سایت سازنده و پیمانکار ساختمان\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک شرکت ساختمانی و پیمانکاری بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام شرکت: [مثلاً «ساختمانی آریا»]\n- حوزه: [ساخت ویلا / آپارتمان / بازسازی / نما / محوطه]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- رنگ سازمانی: [مثلاً آبی مهندسی و خاکستری]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم درخواست برآورد: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته روند ساخت را نشان می‌دهد: زمین خالی → خاکبرداری و فونداسیون → اسکلت و ستون‌ها → دیوارچینی و سقف → نمای ساختمان → ساختمان کامل با چراغ‌های روشن در غروب.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، پروژه‌ها، خدمات، مراحل کار، درباره ما، تماس» و دکمهٔ «درخواست برآورد».\n2. **هیرو اسکرول‌محور** با عنوان «از زمین خالی تا خانهٔ رویایی» و زیرعنوان کوتاه.\n3. **دربارهٔ شرکت:** سابقه، تیم، مجوزها و آمار (تعداد پروژه، متر مربع ساخته‌شده، سال تجربه).\n4. **خدمات:** ساخت ویلا، ساخت آپارتمان، بازسازی، نمای ساختمان، محوطه‌سازی، مدیریت پروژه.\n5. **نمونه پروژه‌ها:** حداقل ۶ پروژه با فیلتر بر اساس نوع، شهر و وضعیت (تکمیل‌شده، در حال اجرا). هر کارت: تصویر، نام، نوع، شهر، سال، متراژ.\n6. **صفحهٔ جزئیات پروژه:** گالری مراحل ساخت با لایت‌باکس، مشخصات (متراژ زمین، زیربنا، تعداد طبقات، سال، مدت اجرا، کاربری)، توضیح، اسلایدر قبل و بعد (اگر تصویر مراحل موجود بود)، پروژه‌های مشابه.\n7. **مراحل کار:** ۶ گام (مشاوره و بازدید، طراحی و مجوز، برآورد و قرارداد، اجرا، نظارت، تحویل).\n8. **تضمین‌ها و مجوزها:** پروانهٔ ساخت، بیمه، ضمانت اجرا، گارانتی پس از تحویل.\n9. **نظرات کارفرماها:** حداقل ۴ نظر با نام و نوع پروژه.\n10. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ هزینه، زمان، مجوز و پرداخت.\n11. **فرم درخواست مشاوره / برآورد:** نام، تلفن، نوع پروژه، متراژ زمین، شهر، بودجهٔ تقریبی، توضیح.\n12. **فوتر:** اطلاعات تماس، آدرس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/projects.js`) نگه دار. پروژه‌های نمونه با نام‌های فارسی و شهرهای ایرانی. اعداد واقع‌گرایانه باشند. اگر محاسبه‌گر تخمین هزینه گذاشتی، صریح بنویس که عدد تقریبی است و مبنای آن متراژ ضربدر نرخ میانگین است.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). متراژ عدد مثبت باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: خاکستری بتنی، سفید، مشکی با لهجهٔ نارنجی ایمنی یا آبی مهندسی. حس استحکام و اعتماد.\n- تصاویر با کیفیت از ساختمان‌ها و مراحل ساخت. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر پروژه‌ها، صفحهٔ جزئیات، لایت‌باکس، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "10": "# پرامپت ساخت وب‌سایت کلینیک زیبایی و دندان‌پزشکی\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک کلینیک زیبایی و دندان‌پزشکی بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام کلینیک: [مثلاً «کلینیک آریا»]\n- تخصص: [دندان‌پزشکی / زیبایی / هر دو]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- ساعات کاری: [مثلاً ۹ تا ۲۱]\n- رنگ سازمانی: [مثلاً فیروزه‌ای و سفید]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم نوبت‌دهی: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای ورودی کلینیک → پذیرش تمیز و روشن → راهرو → اتاق درمان با تجهیزات مدرن → نمای نزدیک دستگاه و لبخند بیمار.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، خدمات، پزشکان، قبل و بعد، سوالات، تماس» و دکمهٔ «رزرو نوبت».\n2. **هیرو اسکرول‌محور** با عنوان «لبخند و زیبایی، با خیال راحت» و زیرعنوان کوتاه.\n3. **دربارهٔ کلینیک:** استاندارد استریلیزاسیون، تجهیزات، مجوزها و آمار (سال سابقه، بیمار راضی، پزشک متخصص).\n4. **خدمات:** حداقل ۱۰ خدمت در دو گروه. دندان‌پزشکی: ایمپلنت، لمینت، کامپوزیت، ارتودنسی، عصب‌کشی، جرم‌گیری. زیبایی: بوتاکس، فیلر، لیزر مو، پاکسازی پوست، مزوتراپی. هر خدمت: نام، توضیح کوتاه، مدت تقریبی، قیمت از به تومان.\n5. **فیلتر خدمات:** بر اساس گروه (دندان‌پزشکی / زیبایی).\n6. **معرفی پزشکان:** ۴ پزشک با تخصص، سابقه و بیوگرافی کوتاه. شمارهٔ نظام پزشکی فقط اگر مقدار واقعی دادم نمایش داده شود؛ در غیر این صورت نمایش نده و از عدد ساختگی استفاده نکن.\n7. **چرا ما:** استریلیزاسیون، تجهیزات به‌روز، مشاورهٔ شفاف، پیگیری پس از درمان.\n8. **قبل و بعد:** اسلایدر تعاملی برای حداکثر ۴ نمونه، با ذکر اینکه تصاویر نمونه هستند و نتایج هر فرد متفاوت است.\n9. **نظرات بیماران:** حداقل ۴ نظر با امتیاز و تاریخ شمسی. هیچ ادعای درمانی قطعی نکن.\n10. **سوالات متداول:** آکاردئونی و تفکیک‌شده برای دندان‌پزشکی و زیبایی. ۶ تا ۸ پرسش.\n11. **فرم نوبت‌دهی:** نام، تلفن، خدمت، پزشک (اختیاری)، تاریخ، ساعت، توضیح.\n12. **فوتر:** اطلاعات تماس، آدرس، ساعات کاری، شبکه‌های اجتماعی، کپی‌رایت، یادآوری «این وب‌سایت جایگزین مشاورهٔ پزشک نیست».\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/services.js`) نگه دار. خدمات، پزشکان و قیمت‌ها را واقع‌گرایانه بنویس. هیچ‌جا اطلاعات پزشکی ساختگی یا وعدهٔ قطعی نتیجه نده.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). تاریخ نباید در گذشته باشد.\n- از کاربر هیچ اطلاعات پزشکی حساسی نخواه در فرم.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: سفید، آبی روشن، فیروزه‌ای و نقره‌ای. حس بهداشتی، تمیز و قابل اعتماد.\n- تصاویر با کیفیت از فضای کلینیک. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- دادهٔ ساختاریافتهٔ کسب‌وکار پزشکی (MedicalBusiness) در صفحهٔ اصلی.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر خدمات، اسلایدر قبل و بعد، لایت‌باکس، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "11": "# پرامپت ساخت وب‌سایت گالری هنری و نمایشگاه\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک گالری هنری بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام گالری: [مثلاً «گالری آریا»]\n- نوع آثار: [نقاشی / خوشنویسی / مجسمه / عکس / چاپ / ترکیبی]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- ساعات بازدید: [مثلاً ۱۱ تا ۲۰، جز دوشنبه‌ها]\n- رنگ سازمانی: [مثلاً سفید گالری و مشکی]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم استعلام خرید: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای ورودی گالری → عبور از درب → سالن اصلی با دیوارهای سفید → حرکت آرام از کنار تابلوها → توقف روی اثر شاخص.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، آثار، هنرمندان، نمایشگاه‌ها، درباره ما، تماس».\n2. **هیرو اسکرول‌محور** با عنوان «هنر را از نزدیک ببینید» و زیرعنوان کوتاه.\n3. **دربارهٔ گالری:** داستان، رویکرد، ساعات بازدید و آدرس.\n4. **آثار:** حداقل ۱۲ اثر با فیلتر بر اساس هنرمند، رسانه (نقاشی، خوشنویسی، مجسمه، عکس، چاپ) و وضعیت (موجود، فروخته‌شده). مرتب‌سازی بر اساس قیمت و جدیدترین. هر کارت: تصویر، نام اثر، هنرمند، سال، قیمت به تومان یا «استعلام قیمت».\n5. **صفحهٔ جزئیات اثر:** تصویر بزرگ با لایت‌باکس و زوم، اطلاعات اثر (نام، هنرمند، سال خلق، تکنیک، ابعاد، قیمت، وضعیت)، توضیح کوتاه، دکمهٔ «استعلام خرید» که به فرم با نام اثر می‌رود، آثار مشابه.\n6. **هنرمندان:** ۴ هنرمند با عکس، بیوگرافی کوتاه و آثارشان.\n7. **نمایشگاه‌ها:** نمایشگاه‌های پیش‌رو و برگزارشده با تاریخ شمسی، مکان و توضیح.\n8. **رویدادها:** افتتاحیه، نشست هنری، کارگاه. تاریخ‌ها شمسی.\n9. **فرم استعلام خرید:** نام، تلفن، نام اثر، توضیح.\n10. **خبرنامه:** ایمیل برای دریافت اطلاع نمایشگاه‌های بعدی.\n11. **فوتر:** اطلاعات تماس، آدرس، ساعات بازدید، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/artworks.js`) نگه دار. نام آثار، هنرمندان و تکنیک‌ها فارسی و واقع‌گرایانه. قیمت‌ها به تومان. آثار «فروخته‌شده» هم داشته باش تا فیلتر وضعیت معنا داشته باشد.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). ایمیل خبرنامه اعتبارسنجی ساده داشته باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: سفید گالری، مشکی و خاکستری خنثی تا رنگ آثار دیده شود. حس آرام و مینیمال.\n- تایپوگرافی ظریف، فضای خالی زیاد.\n- تصاویر با کیفیت از آثار هنری. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- لایت‌باکس با کیبورد کار کند: ArrowLeft و ArrowRight برای تصویر بعدی و قبلی، Escape برای بستن.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلترها، صفحهٔ جزئیات اثر، لایت‌باکس با کیبورد، فرم‌ها، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "12": "# پرامپت ساخت وب‌سایت مدرسه و آموزشگاه\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک مدرسه یا آموزشگاه بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام مدرسه/آموزشگاه: [مثلاً «مجتمع آموزشی آریا»]\n- نوع: [مدرسهٔ پیش‌دبستان تا متوسطه / آموزشگاه زبان / کنکور / مهارت]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- رنگ سازمانی: [مثلاً آبی و سبز]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم ثبت‌نام: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). شهریه‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها و سال تحصیلی شمسی باشند (مثلاً «سال تحصیلی ۱۴۰۵–۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته از بیرون به داخل حرکت می‌کند: نمای ساختمان مدرسه یا ورودی آموزشگاه → عبور از درب → راهرو با تخته‌اعلان‌ها → کلاس درس پرنور → کارگاه یا آزمایشگاه → کتابخانه یا حیاط.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، دوره‌ها، اساتید، امکانات، اخبار، تماس» و دکمهٔ «ثبت‌نام».\n2. **هیرو اسکرول‌محور** با عنوان «آموزشی که آینده را می‌سازد» و زیرعنوان کوتاه.\n3. **درباره و چشم‌انداز:** هدف آموزشی، روش تدریس، آمار (دانش‌آموز، فارغ‌التحصیل، سال سابقه، نرخ قبولی فقط اگر واقعی است).\n4. **مقاطع یا دوره‌ها:** حداقل ۸ مورد با فیلتر بر اساس مقطع/دسته و روزهای برگزاری. هر کارت: نام، مقطع یا سطح، مدت، روزهای برگزاری، شهریه به تومان.\n5. **صفحهٔ جزئیات دوره:** سرفصل‌ها (لیست یا آکاردئون)، پیش‌نیاز، مدت، سطح، مدرس، روز و ساعت برگزاری، شهریه، ظرفیت، دوره‌های مشابه، دکمهٔ پیش‌ثبت‌نام.\n6. **اساتید و مربیان:** ۴ نفر با تخصص، مدرک و سابقه.\n7. **امکانات:** کلاس‌های مجهز، آزمایشگاه، کتابخانه، حیاط، سرویس، مشاورهٔ تحصیلی.\n8. **تقویم آموزشی و اخبار:** رویدادها با تاریخ شمسی.\n9. **نظرات دانش‌آموزان یا والدین:** حداقل ۴ نظر با نام و تاریخ شمسی.\n10. **سوالات متداول:** آکاردئونی، ۵ تا ۶ پرسش دربارهٔ ثبت‌نام، شهریه، اقساط و امکانات.\n11. **فرم ثبت‌نام / پیش‌ثبت‌نام:** نام دانش‌آموز، نام والد (برای مقاطع پایین‌تر)، تلفن، دوره یا مقطع، توضیح.\n12. **فوتر:** اطلاعات تماس، آدرس، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/courses.js`) نگه دار. دوره‌ها و مقاطع نمونه با نام‌های فارسی (زبان انگلیسی کودک، ریاضی کنکور، برنامه‌نویسی پایتون، پایهٔ ششم، متوسطهٔ اول). شهریه‌ها به تومان. اگر لینک دانلود سرفصل می‌گذاری، فایل واقعی داشته باشد وگرنه دکمه را حذف کن.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). اگر تاریخ تولد می‌گیرید با تقویم شمسی ساده باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: آبی، سبز و زرد ملایم. حس دوستانه، منظم و قابل اعتماد.\n- تصاویر با کیفیت از کلاس‌ها و فضای آموزشی. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- دادهٔ ساختاریافتهٔ Course برای صفحه‌های دوره.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر دوره‌ها، صفحهٔ جزئیات، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n", "13": "# پرامپت ساخت وب‌سایت شرکت صنعتی و کارخانه\n\n## نقش\n\nتو یک طراح و توسعه‌دهندهٔ وب ارشد هستی. یک وب‌سایت کامل، حرفه‌ای و واکنش‌گرا برای یک شرکت صنعتی و کارخانه بساز. خروجی باید آمادهٔ انتشار باشد: build بدون خطا، تست‌شده در مرورگر، بدون خطای کنسول.\n\n## اطلاعات پروژه (این بخش را قبل از ارسال کامل کن)\n\n- نام شرکت: [مثلاً «صنایع آریا»]\n- حوزهٔ تولید: [فلز / پلاستیک / غذایی / شیمیایی / بسته‌بندی / قطعات]\n- شعار: [یک جمله کوتاه]\n- شهر و آدرس کارخانه: [ ]\n- تلفن: [ ] — ایمیل: [ ] — اینستاگرام: [ ]\n- رنگ سازمانی: [مثلاً آبی نفتی و نارنجی]\n- فایل ویدیو: [ضمیمه شده / خودت انتخاب کن]\n- سایت نمونهٔ مورد پسند: [اختیاری]\n- فرم درخواست استعلام: فقط پیام موفقیت سمت مرورگر [یا: ارسال به ایمیل ...]\n\n## زبان فارسی و چیدمان راست‌به‌چپ (الزامی)\n\n- کل سایت فارسی باشد: `lang=\"fa\"` و `dir=\"rtl\"`.\n- فونت فارسی وزیرمتن (`@fontsource-variable/vazirmatn`). هیچ فونت دیگری برای متن فارسی استفاده نکن.\n- همهٔ اعداد در متن‌ها فارسی باشند (۱۲۳٫۴۵۶). قیمت‌ها به تومان و با جداکنندهٔ فارسی نوشته شوند.\n- تاریخ‌ها شمسی باشند (مثلاً «۱۴۰۴/۰۹/۱۲» یا «دی ۱۴۰۴»).\n- همهٔ دکمه‌ها، پیام‌های خطا، placeholderها، متن‌های کمکی و `aria-label`ها فارسی باشند.\n- آیکون‌های جهت‌دار (فلش‌ها، بازگشت) در RTL آینه شوند. کاروسل و گالری در RTL درست کار کنند: فلش سمت چپ = بعدی، فلش راست = قبلی و درگ با ماوس/لمس درست باشد.\n- صفحهٔ ۴۰۴ کاملاً فارسی باشد.\n- عنوان صفحه‌ها و توضیحات متا فارسی و یکتا برای هر صفحه باشند.\n\n## هیرو اسکرول‌محور (مهم‌ترین بخش)\n\n### روایت ویدیو\nدوربین پیوسته خط تولید را نشان می‌دهد: نمای سالن کارخانه و مواد اولیه → دستگاه‌ها و نوار تولید → مراحل ساخت و پردازش → بسته‌بندی → محصول نهایی آمادهٔ ارسال در انبار.\n\n### مشخصات فنی\n- بخش هیرو ارتفاع ۳۲۰vh در دسکتاپ و ۲۸۰vh در موبایل داشته باشد. محتوا داخل آن sticky بماند.\n- ویدیو هرگز `play()` یا loop نشود و همیشه `paused` بماند.\n- اسکرول به پایین = ویدیو جلو برود. اسکرول به بالا = ویدیو عقب برگردد.\n- پیشرفت اسکرول (۰ تا ۱) ضربدر مدت ویدیو = `currentTime`.\n- لیسنر اسکرول فقط هدف را ذخیره کند. همهٔ جابه‌جایی‌ها در `requestAnimationFrame` با نرم‌سازی (میان‌یابی حدود ۰٫۱۶) انجام شود.\n- جابه‌جایی کمتر از ۰٫۰۲ ثانیه نادیده گرفته شود. اگر `video.seeking` بود، جابه‌جایی جدید اعمال نشود تا روی قبلی انباشته نشود.\n- متن و راهنمای اسکرول با پیشرفت اسکرول محو شوند (مثلاً تا ۲۶٪ کاملاً محو).\n- حلقهٔ رندر فقط وقتی هیرو در صفحه دیده می‌شود اجرا شود (IntersectionObserver).\n- تصویر جایگزین زیر ویدیو باشد. اگر ویدیو خطا داد یا هنوز آماده نبود، تصویر دیده شود.\n- اگر `prefers-reduced-motion` فعال بود، ویدیو اصلاً ساخته نشود و فقط تصویر ثابت نمایش داده شود.\n- برای iOS رویداد `touchstart` یک‌باره برای `video.load()` اضافه شود. ویدیو `muted`، `playsInline`، `preload=\"auto\"` باشد. اگر رویداد `play` رخ داد، فوراً pause شود.\n- ویدیو: ۶ تا ۱۰ ثانیه، افقی، H.264 MP4 با moov در ابتدا (faststart)، ۷۲۰p تا ۱۰۸۰p، زیر ۸ مگابایت، بدون صدا.\n- اگر فایل ویدیو ضمیمه نشد: از تصویر جایگزین با زوم/پارالاکس اسکرول‌محور استفاده کن و کد ویدیو را آماده نگه دار تا فایل بعداً جایگزین شود. این را در گزارش نهایی بنویس.\n\n### پشتیبانی Range و تست\n- سرور باید درخواست‌های Range را پشتیبانی کند (پاسخ ۲۰۶ با `Content-Range` و `Accept-Ranges`).\n- اگر روی میزبانی منتشر می‌شود که Range را برای فایل‌های استاتیک پشتیبانی نمی‌کند، در Worker برای فایل‌های ویدیویی و صوتی خودت Range را پیاده کن.\n- بعد از انتشار روی لینک عمومی، با مرورگر واقعی تست کن: `seekable` کل مدت ویدیو را نشان دهد، با اسکرول به پایین و بالا زمان ویدیو جلو و عقب برود، `paused` همیشه true بماند و رویداد `play` رخ ندهد.\n\n## ساختار صفحات و بخش‌ها\n\n1. **هدر چسبان:** لوگو، منوی «خانه، محصولات، توان تولید، کیفیت، درباره ما، تماس» و دکمهٔ «درخواست استعلام».\n2. **هیرو اسکرول‌محور** با عنوان «تولید با دقت، تحویل با اطمینان» و زیرعنوان کوتاه.\n3. **دربارهٔ شرکت:** تاریخچه، ماموریت، آمار (سال سابقه، متر مربع کارخانه، ظرفیت تولید، پرسنل).\n4. **محصولات:** حداقل ۸ محصول با فیلتر بر اساس دسته و کاربرد. هر کارت: تصویر، نام، دسته، کاربرد کوتاه، استاندارد.\n5. **صفحهٔ جزئیات محصول:** گالری با لایت‌باکس، جدول مشخصات فنی، کاربردها، استانداردها و گواهی‌ها، محصولات مشابه، دکمهٔ «درخواست استعلام» با نام محصول.\n6. **مقایسهٔ محصولات:** امکان انتخاب دو محصول و نمایش کنار هم مشخصات فنی.\n7. **خطوط تولید و توان تولید:** توضیح خطوط، ظرفیت روزانه یا ماهانه، تجهیزات.\n8. **کیفیت و آزمایشگاه:** کنترل کیفیت، آزمون‌ها، استانداردها. هیچ گواهی‌نامه یا عدد ساختگی ننویس؛ فقط چیزهایی که در اطلاعات پروژه دادم یا به‌صورت نمونهٔ قابل جایگزینی مشخص شده‌اند.\n9. **پروژه‌ها و مشتریان:** نمونه همکاری‌ها با نام صنعت (نه نام برند واقعی بدون اجازه).\n10. **اخبار:** حداقل ۳ خبر با تاریخ شمسی.\n11. **فرم درخواست همکاری / استعلام:** نام شرکت، نام رابط، تلفن، ایمیل، موضوع (خرید، نمایندگی، تأمین مواد اولیه)، محصول، مقدار یا تناژ، توضیح.\n12. **فوتر:** اطلاعات تماس، آدرس کارخانه، لینک‌ها، شبکه‌های اجتماعی، کپی‌رایت.\n\n## داده‌های نمونه\n\nداده‌ها را در یک فایل جدا (مثل `src/data/products.js`) نگه دار. محصولات صنعتی نمونه با نام فارسی و مشخصات فنی واقع‌گرایانه (ابعاد، وزن، جنس، استاندارد). اگر کاتالوگ PDF ندارم، دکمهٔ دانلود را حذف کن یا فقط وقتی فایل واقعی گذاشتم نمایش بده.\n\n## فرم‌ها و اعتبارسنجی\n\n- فیلدهای اجباری علامت‌گذاری شوند. پیام‌های خطا فارسی و کنار همان فیلد باشند.\n- تلفن با ارقام فارسی و لاتین پذیرفته شود (regex هر دو). ایمیل اعتبارسنجی ساده داشته باشد.\n- اگر فرم چندمرحله‌ای ساختی (اطلاعات شرکت، درخواست، تایید)، هر مرحله اعتبارسنجی فارسی داشته باشد و امکان برگشت باشد.\n- بعد از ارسال معتبر، پیام موفقیت فارسی نشان داده شود. دکمهٔ بی‌عمل نگذار.\n- اگر بک‌اند نخواستم، فرم فقط سمت مرورگر باشد و این را در گزارش نهایی بنویس.\n\n## طراحی\n\n- پالت: آبی نفتی، خاکستری، سفید با لهجهٔ نارنجی صنعتی. حس مهندسی، دقت و اعتماد.\n- تصاویر با کیفیت از خط تولید، محصولات و کارخانه. اگر عکس واقعی ندادم، تصاویر مناسب تولید کن.\n- انیمیشن ورود ملایم بخش‌ها. بدون انیمیشن سنگین.\n- واکنش‌گرا و بدون سرریز افقی در عرض ۳۹۰ پیکسل. جدول مشخصات فنی در موبایل اسکرول افقی داشته باشد.\n\n## دسترس‌پذیری، سئو و کارایی\n\n- skip-link، پیمایش کامل با کیبورد، فوکوس واضح، کنتراست کافی، `aria-label` فارسی.\n- عنوان و توضیحات متا برای هر صفحه، Open Graph، `sitemap.xml` و `robots.txt`.\n- دادهٔ ساختاریافتهٔ Organization و Product در صفحه‌های مرتبط.\n- تصاویر WebP/AVIF یا فشرده، lazy-load برای تصاویر پایین صفحه.\n- خطای کنسول صفر.\n\n## تست و انتشار\n\n1. build بگیر و مطمئن شو خطایی نیست.\n2. در مرورگر تست کن: اسکرول ویدیو (جلو و عقب، paused همیشه)، فیلتر محصولات، صفحهٔ جزئیات، جدول مشخصات در موبایل، مقایسه، فرم، موبایل ۳۹۰ پیکسل، حالت reduced-motion، تصویر جایگزین.\n3. سایت را روی لینک عمومی Freebuff منتشر کن.\n4. بعد از انتشار، همان تست‌های اسکرول ویدیو و صفحات را روی لینک عمومی انجام بده.\n5. گزارش نهایی کوتاه فارسی: لینک عمومی، چه چیزهایی تست شد، چه چیزی تست نشد.\n"};
+
+const PROMPTS = META.map(function (m) {
+  return { id: m.id, title: m.title, file: m.file, summary: m.summary, tags: m.tags, content: CONTENT[m.id] || "" };
+});
+const TOTAL = PROMPTS.length;
+
+/* ===== ابزارها ===== */
+const $ = function (s, r) { return (r || document).querySelector(s); };
+const $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+const FA_DIGITS = "۰۱۲۳۴۵۶۷۸۹";
+function toFa(n) { return String(n).replace(/\d/g, function (d) { return FA_DIGITS[+d]; }); }
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function norm(s) { return String(s || "").toLowerCase().replace(/\u200c/g, " ").replace(/\s+/g, " ").trim(); }
+function faNumOnly(s) { return String(s || "").replace(/[۰-۹]/g, function (d) { return String(FA_DIGITS.indexOf(d)); }); }
+
+/* حافظهٔ محلی با محافظت در برابر خطا */
+const store = {
+  get: function (k, fb) {
+    try { const v = localStorage.getItem(k); return v === null ? fb : JSON.parse(v); } catch (e) { return fb; }
+  },
+  set: function (k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* بی‌صدا */ }
+  }
+};
+
+/* ===== وضعیت ===== */
+const state = {
+  currentId: null,
+  query: "",
+  filter: "all",       /* all | fav */
+  activeTag: null,
+  favorites: new Set(store.get("pg_favorites", [])),
+  copied: new Set(store.get("pg_copied", [])),
+  sections: [],        /* {heading, rawBody, isInfo} برای پرامپت باز */
+  openState: {},       /* باز/بستهٔ بخش‌ها برای پرامپت فعلی */
+  tagsExpanded: false  /* نمایش همهٔ برچسب‌ها */
+};
+
+/* ===== تم ===== */
+function applyTheme(t) {
+  document.documentElement.setAttribute("data-theme", t);
+  const b = $("#themeBtn");
+  const dark = t === "dark";
+  b.textContent = dark ? "☀️" : "🌙";
+  b.setAttribute("aria-label", dark ? "تغییر به تم روشن" : "تغییر به تم تاریک");
+  b.setAttribute("title", dark ? "تغییر به تم روشن" : "تغییر به تم تاریک");
+}
+(function initTheme() {
+  const saved = store.get("pg_theme", null);
+  const sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  applyTheme(saved || (sysDark ? "dark" : "light"));
+})();
+$("#themeBtn").addEventListener("click", function () {
+  const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  applyTheme(next);
+  store.set("pg_theme", next);
+});
+
+/* ===== توست ===== */
+let toastTimer = null;
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2200);
+}
+
+/* ===== رندر مارک‌داون ساده و امن ===== */
+function inlineFmt(escaped) {
+  return escaped
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+?)`/g, "<code>$1</code>");
+}
+function renderMarkdown(text) {
+  const lines = String(text).replace(/\r\n?/g, "\n").split("\n");
+  let html = "";
+  let listType = null; /* ul | ol */
+  let para = [];
+  function flushPara() {
+    if (para.length) { html += "<p>" + inlineFmt(escapeHtml(para.join(" "))) + "</p>"; para = []; }
+  }
+  function closeList() { if (listType) { html += "</" + listType + ">"; listType = null; } }
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i];
+    const line = raw.replace(/\s+$/, "");
+    const trimmed = line.trim();
+    if (!trimmed) { flushPara(); closeList(); continue; }
+    let m;
+    if ((m = trimmed.match(/^(#{3,6})\s+(.+)$/))) {
+      flushPara(); closeList();
+      html += "<h4>" + inlineFmt(escapeHtml(m[2])) + "</h4>";
+    } else if ((m = trimmed.match(/^[-*•]\s+(.+)$/))) {
+      flushPara();
+      if (listType !== "ul") { closeList(); html += "<ul>"; listType = "ul"; }
+      html += "<li>" + inlineFmt(escapeHtml(m[1])) + "</li>";
+    } else if ((m = trimmed.match(/^\d+[.)]\s+(.+)$/))) {
+      flushPara();
+      if (listType !== "ol") { closeList(); html += "<ol>"; listType = "ol"; }
+      html += "<li>" + inlineFmt(escapeHtml(m[1])) + "</li>";
+    } else {
+      closeList();
+      para.push(trimmed);
+    }
+  }
+  flushPara(); closeList();
+  return html;
+}
+
+/* تقسیم پرامپت به بخش‌ها بر اساس تیترهای ## */
+function splitSections(content) {
+  const lines = String(content).replace(/\r\n?/g, "\n").split("\n");
+  const sections = [];
+  let cur = null;
+  let inCode = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^```/.test(line.trim())) inCode = !inCode;
+    const m = !inCode && line.match(/^##\s+(.+)$/);
+    if (m) {
+      if (cur) sections.push(cur);
+      cur = { heading: m[1].trim(), lines: [] };
+    } else if (cur) {
+      cur.lines.push(line);
+    }
+    /* خطوط قبل از اولین ## (تیتر اصلی #) نادیده گرفته می‌شوند؛ عنوان در سربرگ نمایش داده می‌شود */
+  }
+  if (cur) sections.push(cur);
+  return sections.map(function (s) {
+    return {
+      heading: s.heading,
+      rawBody: s.lines.join("\n").trim(),
+      isInfo: /^اطلاعات پروژه/.test(s.heading)
+    };
+  });
+}
+
+/* هایلایت عبارت جست‌وجو در متن‌های صفحه */
+function highlightIn(root, query) {
+  const q = String(query || "").trim().replace(/\s+/g, " ").toLowerCase();
+  if (q.length < 2) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  const nodes = [];
+  let n;
+  while ((n = walker.nextNode())) nodes.push(n);
+  nodes.forEach(function (node) {
+    const text = node.nodeValue;
+    if (!text) return;
+    const low = text.toLowerCase();
+    const qLatin = faNumOnly(q);
+    const useLatin = /[0-9]/.test(qLatin) && low.indexOf(q) === -1 && faNumOnly(low).indexOf(qLatin) !== -1 && faNumOnly(low).length === text.length;
+    const hay = useLatin ? faNumOnly(low) : low;
+    const needle = useLatin ? qLatin : q;
+    let pos = hay.indexOf(needle);
+    if (pos === -1) return;
+    const frag = document.createDocumentFragment();
+    let start = 0;
+    while (pos !== -1) {
+      if (pos > start) frag.appendChild(document.createTextNode(text.slice(start, pos)));
+      const mark = document.createElement("mark");
+      mark.className = "hit";
+      mark.textContent = text.slice(pos, pos + needle.length);
+      frag.appendChild(mark);
+      start = pos + needle.length;
+      pos = hay.indexOf(needle, start);
+    }
+    if (start < text.length) frag.appendChild(document.createTextNode(text.slice(start)));
+    node.parentNode.replaceChild(frag, node);
+  });
+}
+
+/* ===== فیلتر و جست‌وجو ===== */
+function promptMatches(p) {
+  if (state.filter === "fav" && !state.favorites.has(p.id)) return false;
+  if (state.activeTag && p.tags.indexOf(state.activeTag) === -1) return false;
+  const q = norm(state.query);
+  if (!q) return true;
+  const qLatin = faNumOnly(q);
+  const hay = norm([p.title, p.summary, p.tags.join(" "), p.content, p.file].join(" "));
+  if (hay.indexOf(q) !== -1) return true;
+  if (qLatin && faNumOnly(hay).indexOf(qLatin) !== -1) return true;
+  return false;
+}
+function visiblePrompts() { return PROMPTS.filter(promptMatches); }
+
+/* ===== رندر ستون کناری ===== */
+function renderTagChips() {
+  const box = $("#tagChips");
+  box.innerHTML = "";
+  const counts = {};
+  PROMPTS.forEach(function (p) { p.tags.forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); });
+  const tags = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b, "fa"); });
+  const LIMIT = 6;
+  const shown = state.tagsExpanded ? tags : tags.filter(function (t, i) {
+    return i < LIMIT || t === state.activeTag;
+  });
+  shown.forEach(function (t) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (state.activeTag === t ? " active" : "");
+    b.textContent = t + " (" + toFa(counts[t]) + ")";
+    b.setAttribute("aria-pressed", state.activeTag === t ? "true" : "false");
+    b.addEventListener("click", function () {
+      state.activeTag = state.activeTag === t ? null : t;
+      renderTagChips();
+      renderList();
+    });
+    box.appendChild(b);
+  });
+  if (tags.length > LIMIT) {
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "chip chip-more";
+    more.setAttribute("aria-expanded", state.tagsExpanded ? "true" : "false");
+    more.textContent = state.tagsExpanded ? "نمایش کمتر" : "برچسب‌های بیشتر (+" + toFa(tags.length - LIMIT) + ")";
+    more.addEventListener("click", function () {
+      state.tagsExpanded = !state.tagsExpanded;
+      renderTagChips();
+    });
+    box.appendChild(more);
+  }
+}
+
+function renderList() {
+  const list = $("#cardList");
+  const items = visiblePrompts();
+  list.innerHTML = "";
+  $("#resultCount").textContent = "نمایش " + toFa(items.length) + " از " + toFa(TOTAL) + " پرامپت";
+  items.forEach(function (p) {
+    const li = document.createElement("li");
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "card" + (state.currentId === p.id ? " active" : "");
+    btn.dataset.id = p.id;
+    if (state.currentId === p.id) btn.setAttribute("aria-current", "true");
+    btn.innerHTML =
+      '<span class="num" aria-hidden="true">' + toFa(parseInt(p.id, 10)) + "</span>" +
+      '<span class="c-main"><span class="c-title">' + escapeHtml(p.title) + "</span>" +
+      '<span class="c-meta">' + escapeHtml(p.tags[0] || "") +
+      (state.copied.has(p.id) ? ' <span class="badge-ok">کپی شد ✓</span>' : "") +
+      "</span></span>";
+    btn.addEventListener("click", function () {
+      selectPrompt(p.id);
+      if (window.innerWidth <= 1000) closeMobileList();
+    });
+    const star = document.createElement("button");
+    star.type = "button";
+    star.className = "star";
+    const isFav = state.favorites.has(p.id);
+    star.setAttribute("aria-pressed", isFav ? "true" : "false");
+    star.setAttribute("aria-label", (isFav ? "حذف " : "افزودن ") + "«" + p.title + "»" + (isFav ? " از علاقه‌مندی‌ها" : " به علاقه‌مندی‌ها"));
+    star.title = isFav ? "حذف از علاقه‌مندی‌ها" : "افزودن به علاقه‌مندی‌ها";
+    star.textContent = isFav ? "★" : "☆";
+    star.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      toggleFavorite(p.id);
+    });
+    li.appendChild(btn);
+    li.appendChild(star);
+    /* دکمهٔ ستاره کنار کارت: برای دسترسی با کیبورد و چیدمان، آن را داخل یک ردیف می‌گذاریم */
+    li.style.display = "flex";
+    li.style.alignItems = "flex-start";
+    li.style.gap = "0";
+    btn.style.flex = "1";
+    list.appendChild(li);
+  });
+
+  const favCountEl = $("#favCount");
+  if (favCountEl) favCountEl.textContent = toFa(state.favorites.size);
+  const copied = PROMPTS.filter(function (p) { return state.copied.has(p.id); }).length;
+  $("#copiedCount").textContent = toFa(copied);
+  $("#progressBar").style.width = Math.round((copied / TOTAL) * 100) + "%";
+  $$(".filter-row .chip").forEach(function (c) {
+    const on = c.dataset.filter === state.filter;
+    c.classList.toggle("active", on);
+    c.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+
+  /* نمایش حالت خالی */
+  const noRes = $("#noResults");
+  if (items.length === 0) {
+    noRes.hidden = false;
+    $("#viewer").hidden = true;
+    $("#welcome").hidden = true;
+  } else {
+    noRes.hidden = true;
+    if (state.currentId && PROMPTS.some(function (p) { return p.id === state.currentId; })) {
+      $("#viewer").hidden = false;
+      $("#welcome").hidden = true;
+    } else if (!state.currentId) {
+      if (!items.length) { /* بالا پوشش داده شد */ } else { $("#welcome").hidden = false; $("#viewer").hidden = true; }
+    } else if (state.currentId) {
+      $("#viewer").hidden = false;
+      $("#welcome").hidden = true;
+    }
+  }
+}
+
+function renderQuickGrid() {
+  const grid = $("#quickGrid");
+  grid.innerHTML = "";
+  PROMPTS.forEach(function (p) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.innerHTML = '<span class="qn">' + toFa(parseInt(p.id, 10)) + "</span><span>" + escapeHtml(p.title) + "</span>";
+    b.addEventListener("click", function () { selectPrompt(p.id); });
+    grid.appendChild(b);
+  });
+}
+
+/* ===== نمایش یک پرامپت ===== */
+function buildSections(p) {
+  state.sections = splitSections(p.content);
+  state.openState = {};
+  state.sections.forEach(function (s, i) { state.openState[i] = true; });
+}
+
+function renderViewer(id) {
+  const p = PROMPTS.filter(function (x) { return x.id === id; })[0];
+  if (!p) return;
+  buildSections(p);
+  $("#welcome").hidden = true;
+  $("#noResults").hidden = true;
+  $("#viewer").hidden = false;
+
+  $("#vNum").textContent = "پرامپت " + toFa(parseInt(p.id, 10)) + " از " + toFa(TOTAL);
+  $("#vTitle").textContent = p.title;
+  $("#vSummary").textContent = p.summary;
+  $("#vFile").innerHTML = "فایل اصلی: <code>" + escapeHtml(p.file) + "</code>";
+
+  const favBtn = $("#favBtn");
+  const isFav = state.favorites.has(p.id);
+  favBtn.setAttribute("aria-pressed", isFav ? "true" : "false");
+  favBtn.textContent = isFav ? "★ در علاقه‌مندی‌ها" : "☆ افزودن به علاقه‌مندی‌ها";
+
+  const tagsBox = $("#vTags");
+  tagsBox.innerHTML = "";
+  p.tags.forEach(function (t) {
+    const c = document.createElement("button");
+    c.type = "button";
+    c.className = "chip" + (state.activeTag === t ? " active" : "");
+    c.textContent = t;
+    c.title = "فیلتر بر اساس این برچسب";
+    c.setAttribute("aria-pressed", state.activeTag === t ? "true" : "false");
+    c.addEventListener("click", function () {
+      state.activeTag = state.activeTag === t ? null : t;
+      renderTagChips();
+      renderList();
+    });
+    tagsBox.appendChild(c);
+  });
+
+  const idx = PROMPTS.findIndex(function (x) { return x.id === p.id; });
+  $("#prevBtn").disabled = idx <= 0;
+  $("#nextBtn").disabled = idx >= TOTAL - 1;
+
+  /* فهرست بخش‌ها */
+  const toc = $("#vToc");
+  toc.innerHTML = "";
+  state.sections.forEach(function (s, i) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = s.heading.replace(/\s*\(.*?\)\s*$/, "");
+    b.addEventListener("click", function () {
+      if (!state.openState[i]) toggleSection(i, true);
+      const target = $("#sec-" + i);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    toc.appendChild(b);
+  });
+
+  /* بدنهٔ بخش‌ها */
+  const body = $("#vBody");
+  body.innerHTML = "";
+  state.sections.forEach(function (s, i) {
+    const sec = document.createElement("section");
+    sec.className = "sec" + (s.isInfo ? " sec-info" : "");
+    sec.id = "sec-" + i;
+
+    const head = document.createElement("button");
+    head.type = "button";
+    head.className = "sec-head";
+    head.setAttribute("aria-expanded", "true");
+    head.setAttribute("aria-controls", "sec-body-" + i);
+    head.innerHTML =
+      '<span class="sec-left"><span>' + escapeHtml(s.heading) + "</span>" +
+      (s.isInfo ? '<span class="need">این بخش را پر کن</span>' : "") +
+      '</span><span class="chev" aria-hidden="true">▾</span>';
+    head.addEventListener("click", function () { toggleSection(i); });
+
+    const secBody = document.createElement("div");
+    secBody.className = "sec-body";
+    secBody.id = "sec-body-" + i;
+    secBody.innerHTML = renderMarkdown(s.rawBody);
+
+    sec.appendChild(head);
+    sec.appendChild(secBody);
+    body.appendChild(sec);
+  });
+
+  body.scrollTop = 0;
+
+  /* هایلایت جست‌وجو در عنوان، توضیح و متن */
+  if (state.query.trim().length >= 2) {
+    highlightIn($("#vTitle"), state.query);
+    highlightIn($("#vSummary"), state.query);
+    highlightIn($("#vBody"), state.query);
+  }
+
+  renderList();
+  const activeCard = $('.card[data-id="' + p.id + '"]');
+  if (activeCard && activeCard.scrollIntoView) {
+    try { activeCard.scrollIntoView({ block: "nearest" }); } catch (e) { /* ignore */ }
+  }
+}
+
+function toggleSection(i, forceOpen) {
+  const sec = $("#sec-" + i);
+  if (!sec) return;
+  const head = $(".sec-head", sec);
+  const open = typeof forceOpen === "boolean" ? forceOpen : sec.classList.contains("collapsed");
+  sec.classList.toggle("collapsed", !open);
+  head.setAttribute("aria-expanded", open ? "true" : "false");
+  state.openState[i] = open;
+}
+
+function selectPrompt(id, opts) {
+  const exists = PROMPTS.some(function (p) { return p.id === id; });
+  if (!exists) return;
+  state.currentId = id;
+  if (!opts || opts.updateHash !== false) {
+    try {
+      history.replaceState(null, "", "#prompt/" + id);
+    } catch (e) {
+      location.hash = "prompt/" + id;
+    }
+  }
+  renderViewer(id);
+  if (!opts || opts.scroll !== false) {
+    const top = $("#viewer").getBoundingClientRect().top + window.pageYOffset - 96;
+    window.scrollTo({ top: Math.max(top, 0), behavior: "smooth" });
+  }
+  $("#main").focus({ preventScroll: true });
+}
+
+function toggleFavorite(id) {
+  if (state.favorites.has(id)) state.favorites.delete(id); else state.favorites.add(id);
+  store.set("pg_favorites", Array.from(state.favorites));
+  const p = PROMPTS.filter(function (x) { return x.id === id; })[0];
+  if (p) toast(state.favorites.has(id) ? "به علاقه‌مندی‌ها اضافه شد ★" : "از علاقه‌مندی‌ها حذف شد");
+  if (state.currentId === id) {
+    const favBtn = $("#favBtn");
+    const isFav = state.favorites.has(id);
+    favBtn.setAttribute("aria-pressed", isFav ? "true" : "false");
+    favBtn.textContent = isFav ? "★ در علاقه‌مندی‌ها" : "☆ افزودن به علاقه‌مندی‌ها";
+  }
+  renderList();
+}
+
+function markCopied(id) {
+  state.copied.add(id);
+  store.set("pg_copied", Array.from(state.copied));
+  renderList();
+}
+
+/* ===== کلیپ‌بورد و دانلود ===== */
+function copyFallback(text) {
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, ta.value.length);
+    const ok = document.execCommand("copy");
+    document.body.removeChild(ta);
+    return ok;
+  } catch (e) { return false; }
+}
+function copyText(text, okMsg, failMsg) {
+  const fail = failMsg || "کپی نشد. متن را دستی انتخاب و کپی کنید.";
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function () {
+      toast(okMsg);
+    }).catch(function () {
+      if (copyFallback(text)) toast(okMsg); else toast(fail);
+    });
+  } else {
+    if (copyFallback(text)) toast(okMsg); else toast(fail);
+  }
+}
+
+function copyAll() {
+  if (!state.currentId) return;
+  const p = PROMPTS.filter(function (x) { return x.id === state.currentId; })[0];
+  copyText(p.content, "متن کامل پرامپت «" + p.title + "» کپی شد ✓", "کپی نشد. متن را دستی انتخاب و کپی کنید.");
+  markCopied(p.id);
+}
+
+function copyProjectInfo() {
+  if (!state.currentId) return;
+  const info = state.sections.filter(function (s) { return s.isInfo; })[0];
+  const body = info ? "## " + info.heading + "\n\n" + info.rawBody : state.sections[0] ? "## " + state.sections[0].heading + "\n\n" + state.sections[0].rawBody : "";
+  copyText(body, "بخش «اطلاعات پروژه» کپی شد ✓ — آن را پر کنید و همراه پرامپت بفرستید.");
+}
+
+function downloadMd() {
+  if (!state.currentId) return;
+  const p = PROMPTS.filter(function (x) { return x.id === state.currentId; })[0];
+  try {
+    const blob = new Blob([p.content], { type: "text/markdown;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = p.file;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    toast("فایل " + p.file + " دانلود شد ⬇");
+  } catch (e) {
+    toast("دانلود در این مرورگر ممکن نشد.");
+  }
+}
+
+function copyLink() {
+  if (!state.currentId) return;
+  const url = location.href.split("#")[0] + "#prompt/" + state.currentId;
+  copyText(url, "لینک این پرامپت کپی شد ✓");
+}
+
+function goSibling(step) {
+  const p = PROMPTS.filter(function (x) { return x.id === state.currentId; })[0];
+  if (!p) { selectPrompt(PROMPTS[0].id); return; }
+  const i = PROMPTS.indexOf(p) + step;
+  if (i < 0 || i >= TOTAL) return;
+  selectPrompt(PROMPTS[i].id);
+}
+
+function closeMobileList() {
+  const sb = $("#sidebar");
+  sb.classList.remove("open");
+  const t = $("#listToggle");
+  t.setAttribute("aria-expanded", "false");
+}
+
+/* ===== رخدادها ===== */
+$("#search").addEventListener("input", function (e) {
+  state.query = e.target.value;
+  renderList();
+  if (state.currentId && PROMPTS.some(function (p) { return p.id === state.currentId; }) && visiblePrompts().length) {
+    renderViewer(state.currentId);
+  }
+});
+$$(".filter-row .chip").forEach(function (c) {
+  c.addEventListener("click", function () {
+    state.filter = c.dataset.filter;
+    renderList();
+  });
+});
+$("#clearFilters").addEventListener("click", function () {
+  state.query = "";
+  state.filter = "all";
+  state.activeTag = null;
+  $("#search").value = "";
+  renderTagChips();
+  renderList();
+  if (state.currentId) renderViewer(state.currentId);
+  $("#search").focus();
+});
+$("#startBtn").addEventListener("click", function () { selectPrompt(PROMPTS[0].id); });
+$("#copyBtn").addEventListener("click", copyAll);
+$("#copyInfoBtn").addEventListener("click", copyProjectInfo);
+$("#downloadBtn").addEventListener("click", downloadMd);
+$("#linkBtn").addEventListener("click", copyLink);
+$("#prevBtn").addEventListener("click", function () { goSibling(-1); });
+$("#nextBtn").addEventListener("click", function () { goSibling(1); });
+$("#favBtn").addEventListener("click", function () { if (state.currentId) toggleFavorite(state.currentId); });
+$("#expandAll").addEventListener("click", function () {
+  state.sections.forEach(function (_, i) { toggleSection(i, true); });
+});
+$("#collapseAll").addEventListener("click", function () {
+  state.sections.forEach(function (_, i) { toggleSection(i, false); });
+});
+$("#listToggle").addEventListener("click", function () {
+  const sb = $("#sidebar");
+  const open = !sb.classList.contains("open");
+  sb.classList.toggle("open", open);
+  this.setAttribute("aria-expanded", open ? "true" : "false");
+});
+
+/* پیمایش با کیبورد: در RTL کلید چپ = بعدی، کلید راست = قبلی */
+document.addEventListener("keydown", function (e) {
+  const tag = (e.target && e.target.tagName || "").toLowerCase();
+  const typing = tag === "input" || tag === "textarea" || tag === "select" || (e.target && e.target.isContentEditable);
+  if (typing) {
+    if (e.key === "Escape" && e.target.id === "search") {
+      e.target.value = "";
+      state.query = "";
+      renderList();
+      if (state.currentId) renderViewer(state.currentId);
+    }
+    return;
+  }
+  if (!$("#viewer").hidden) {
+    if (e.key === "ArrowLeft") { e.preventDefault(); goSibling(1); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); goSibling(-1); }
+  }
+});
+
+/* مسیر با hash: #prompt/01 */
+function idFromHash() {
+  const m = (location.hash || "").match(/#prompt\/(\d{1,2})/);
+  if (!m) return null;
+  const id = ("0" + m[1]).slice(-2);
+  return PROMPTS.some(function (p) { return p.id === id; }) ? id : null;
+}
+window.addEventListener("hashchange", function () {
+  const id = idFromHash();
+  if (id && id !== state.currentId) selectPrompt(id, { updateHash: false, scroll: false });
+});
+
+/* ===== شروع ===== */
+renderQuickGrid();
+renderTagChips();
+renderList();
+(function boot() {
+  const id = idFromHash();
+  if (id) {
+    selectPrompt(id, { scroll: false });
+  } else {
+    $("#welcome").hidden = false;
+    $("#viewer").hidden = true;
+  }
+})();
+</script>
+</body>
+</html>
